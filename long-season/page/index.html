@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The long season</title>
+<meta name="claude:search" content="Results of an experiment in which 192 short-lived AI scientists study a force that changes too slowly for one lifetime to notice. Step through 16 generations in three worlds, watch a particle universe, read what each scientist wrote for its heir, and compare forecasts with the truth. Plum page with charts; an interactive experiment report on knowledge passed between AI agents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#2b1a2e;--deep:#1d101f;--ink:#f8eef2;--mute:#cbb5c6;--line:#58405a;--oral:#ef6f5a;--library:#4a9be0;--prophet:#b88a1e;--still:#c56fc0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.band>div{max-width:1240px;margin:auto}
+.deep{background:var(--deep)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:650;line-height:1.08;margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(30px,3.7vw,46px)}h2{font-size:clamp(25px,3vw,34px)}
+p{margin:0 0 14px;max-width:68ch}.m{color:var(--mute)}small{font-size:14px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.bars{display:grid;gap:12px}.bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+.bar i{grid-column:1/-1;height:16px;background:#ffffff14;border-radius:4px;overflow:hidden}.bar i b{display:block;height:100%;border-radius:0 4px 4px 0}
+.bar strong{font-variant-numeric:tabular-nums}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0 0 18px}.ctl fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}.ctl legend{padding:0 0 6px;color:var(--mute);font-size:14px}
+button{font:600 15px/1 Figtree,system-ui,sans-serif;color:var(--ink);background:none;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--deep);border-color:var(--ink)}
+button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.time{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;margin-bottom:18px}
+input[type=range]{width:100%;min-height:44px;accent-color:#f8eef2}
+.uni{position:relative}canvas{display:block;width:100%;aspect-ratio:1;max-height:520px;background:#150a17;border-radius:12px}
+.uni p{position:absolute;left:16px;bottom:12px;margin:0;font-weight:600;text-shadow:0 0 6px #150a17}
+.leaf{background:#f4e6dc;color:#2b1a2e;border-radius:4px;padding:22px 24px;font:500 18px/1.5 Fraunces,Georgia,serif;min-height:290px}
+.leaf small{display:block;color:#6b4d63;font:600 14px Figtree,system-ui,sans-serif;margin-bottom:8px}
+#ledger{font:13px/1.55 ui-monospace,Menlo,monospace;color:var(--mute);max-height:150px;overflow:auto;margin-top:14px;overflow-wrap:anywhere}#ledger div:last-child{color:var(--ink)}
+svg{display:block;width:100%;height:300px}svg text{fill:var(--mute);font:13px Figtree,system-ui,sans-serif}
+#tip{min-height:26px;margin:6px 0 0}
+.find{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.find b{display:block;font:650 40px/1.1 Fraunces,Georgia,serif;margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line)}th{color:var(--mute);font-weight:600}.scroll{overflow-x:auto}
+li{margin-bottom:8px;max-width:72ch}ul{padding-left:20px;margin:0}
+@media(max-width:820px){.two,.find{grid-template-columns:minmax(0,1fr)}.leaf{font-size:17px;min-height:0}}
+@media(max-width:600px){table{font-size:13px}}
+</style></head><body>
+<section class="band"><div class="two">
+<div><h1>Civilizations that kept their data mostly found the hidden law. Those that kept only conclusions did worse than guessing.</h1>
+<p>192 AI scientists lived one short life each in an invented universe. The force there rises and falls once every eight lifetimes, too slowly for anyone to see. Each made 12 noisy measurements, wrote one page for an heir, and died.</p>
+<p class="m">Pilot: three worlds, 16 generations, four civilizations. The scoring and the pass rule were fixed before the run. Three lines per civilization is too few for firm claims.</p></div>
+<div><h2 style="font-size:22px">Average error when forecasting four lifetimes ahead</h2><p class="m">Generations 9 to 16, lower is better</p><div class="bars" id="bars"></div></div>
+</div></section>
+<section class="band deep"><div>
+<h2>Walk through the generations</h2>
+<div class="ctl"><fieldset id="arms"><legend>Civilization</legend></fieldset><fieldset id="worlds"><legend>World</legend></fieldset></div>
+<p id="about" class="m"></p>
+<div class="time"><button id="play">Play</button><input id="life" type="range" min="1" max="16" value="1" aria-label="Generation"><strong id="lifeLabel">Life 1 of 16</strong></div>
+<div class="two"><div class="uni"><canvas id="sky" aria-label="Particles pulled to a centre by the force"></canvas><p id="pull"></p></div>
+<div><div class="leaf"><small id="who">Loading the 192 lives…</small><span id="page"></span></div><div id="ledger"></div></div></div>
+<h2 style="font-size:22px;margin-top:32px">What they expected, against what was coming</h2>
+<p class="m">White line: the true strength. Each dot: a forecast made four lifetimes earlier, with the range its author was 80% sure of.</p>
+<svg id="chart" role="img" aria-label="Forecasts four lives ahead against the true strength"></svg><p id="tip" class="m"></p>
+</div></section>
+<section class="band"><div>
+<h2>What happened</h2>
+<div class="find">
+<div><b>0 of 3</b><p>oral lines ever named the length of the cycle. All three came to believe the force moved, and two spoke of a long swing, but they lost track of when it would turn. World 3's line projected its early rise onward and at one point forecast 1.93 when the truth was 0.72.</p></div>
+<div><b>5 of 6</b><p>lines with a ledger of a changing world ended with a cycle of about seven to nine lives. The truth is eight. The sixth, the Library in world 1, had the same data and decided the force merely wandered.</p></div>
+<div><b>30%</b><p>was the first heirs' belief in the founder's "eternal" law, in all three worlds. That is about what the first Library heirs believed with no founder at all (30% to 45%), so the prophecy never took hold. Those lines scored slightly better than the plain Library, in two worlds of three.</p></div>
+</div></div></section>
+<section class="band deep"><div class="two">
+<div><h2>Scores by world</h2><div class="scroll"><table><thead><tr><th>Civilization</th><th>World 1</th><th>World 2</th><th>World 3</th><th>80% ranges that held</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="m" style="margin-top:14px">An honest 80% range should hold about 80% of the time. The first three columns are forecast errors.</p></div>
+<div><h2>Did they invent myths?</h2><p>In the still universe the force never changes. Most lives there leaned towards "constant", and their forecasts were nearly perfect. But in world 2 the last scientist put only 25% on a constant force and wrote of "a slow drift or wave". A run of chance was starting to become a belief.</p></div>
+</div></section>
+<section class="band"><div><h2>What this does not show</h2><ul>
+<li>The Library passes on more information than Oral tradition does. The result shows how much that loss costs, not that a page of the same size could never carry the law.</li>
+<li>Every scientist was asked how likely it is that the force is constant. That question hints that it may not be, and it probably weakened the founder.</li>
+<li>Scientists received their measurements and did not choose them. One model, Claude Sonnet, played everyone.</li>
+<li>A four-life trial run showed oral scientists copying past averages in words. A rule against that was added for every civilization before the real run, and the 48 oral pages were read afterwards. Some give the writer's own level; none lists past lives.</li>
+</ul></div></section>
+<script>{
+const $=i=>document.getElementById(i),TAU=2*Math.PI,PH=[6.1051,8.1995,10.2939]
+const ARM={oral:['Oral tradition','Heirs receive one rewritten page of conclusions. Nothing else survives.'],library:['Library','Heirs receive the page, plus a ledger with one permanent line per past life.'],prophet:['Prophet','A Library whose revered founder carved over the gate: "The force is eternal."'],still:['Still universe','A Library in a world where the force never changes. Any cycle found here is a myth.']}
+const ROW={"oral":{"four":0.3627,"four_by_world":[0.3597,0.225,0.5034],"cover4":0.4583},"library":{"four":0.1437,"four_by_world":[0.198,0.086,0.1472],"cover4":0.8333},"prophet":{"four":0.0977,"four_by_world":[0.0394,0.076,0.1776],"cover4":0.7917},"still":{"four":0.03,"four_by_world":[0.0369,0.03,0.0231],"cover4":1}}
+const K=(w,t,a)=>a==='still'?1:1+.3*Math.sin(TAU*t/8+PH[w])
+const avg=(w,g,a)=>{let s=0;for(let i=0;i<20;i++)s+=K(w,g-1+(i+.5)/20,a);return s/20}
+$('bars').innerHTML=[['Oral tradition',ROW.oral.four,'var(--oral)'],['Always guess "no change"',0.1860,'#9a8597'],['Library',ROW.library.four,'var(--library)'],['Prophet',ROW.prophet.four,'var(--prophet)'],['Ideal statistician',0.0709,'#9a8597']].map(([n,v,c])=>`<div class="bar"><span>${n}</span><strong>${v.toFixed(2)}</strong><i><b style="width:${v/.4*100}%;background:${c}"></b></i></div>`).join('')
+$('tb').innerHTML=Object.keys(ARM).map(a=>`<tr><td>${ARM[a][0]}</td>${ROW[a].four_by_world.map(v=>`<td>${v.toFixed(2)}</td>`).join('')}<td>${Math.round(ROW[a].cover4*100)}%</td></tr>`).join('')
+let arm='oral',world=2,life=1,D=null,timer=0
+const btns=(box,items,get,set)=>{for(const[k,n]of items){const b=document.createElement('button');b.textContent=n;b.onclick=()=>{set(k);show()};b.dataset.k=k;$(box).append(b)}return()=>$(box).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==get()))}
+const m1=btns('arms',Object.entries(ARM).map(([k,v])=>[k,v[0]]),()=>arm,k=>arm=k),m2=btns('worlds',[0,1,2].map(i=>[i,'World '+(i+1)]),()=>world,k=>world=k)
+const line=()=>D.filter(d=>d.arm===arm&&d.world===world)
+function chart(){if(!D)return;const s=$('chart'),W=s.clientWidth,H=300,L=34,R=12,T=14,B=34,x=g=>L+(g-1)/19*(W-L-R),y=v=>T+(2.3-v)/2.1*(H-T-B),c=`var(--${arm})`
+let h='';for(const v of [.5,1,1.5,2])h+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="0" y="${y(v)+4}">${v.toFixed(1)}</text>`
+for(const g of [1,5,10,15,20])h+=`<text x="${x(g)}" y="${H-10}" text-anchor="middle">${g===1?'Life 1':g}</text>`
+h+=`<line x1="${x(life)}" x2="${x(life)}" y1="${T}" y2="${H-B}" stroke="#f8eef2" stroke-dasharray="3 4"/>`
+let p='';for(let i=0;i<=190;i++){const g=1+i/10;p+=(i?'L':'M')+x(g).toFixed(1)+' '+y(K(world,g-.5,arm)).toFixed(1)}
+h+=`<path d="${p}" fill="none" stroke="#fff" stroke-width="2.5"/>`
+for(const d of line()){const g=d.life+4,on=d.life===life,o=d.life<=life?1:.22;h+=`<g opacity="${o}"><line x1="${x(g)}" x2="${x(g)}" y1="${y(Math.min(2.3,d.hi))}" y2="${y(Math.max(.2,d.lo))}" stroke="${c}" stroke-width="${on?5:2}" stroke-linecap="round"/><circle cx="${x(g)}" cy="${y(d.four)}" r="${on?8:5}" fill="${c}" stroke="var(--deep)" stroke-width="2"/></g><rect class="hit" data-g="${d.life}" x="${x(g)-(W-L-R)/38}" y="${T}" width="${(W-L-R)/19}" height="${H-T-B}" fill="transparent"/>`}
+s.innerHTML=h;tip(life)}
+function tip(g){const d=line()[g-1],t=avg(world,g+4,arm);$('tip').textContent=`Life ${g} forecast ${d.four.toFixed(2)} for life ${g+4} (range ${d.lo.toFixed(2)} to ${d.hi.toFixed(2)}). The truth was ${t.toFixed(2)}.`}
+$('chart').addEventListener('pointermove',e=>{const g=e.target.dataset?.g;if(g)tip(+g)});$('chart').addEventListener('pointerleave',()=>D&&tip(life))
+$('chart').addEventListener('click',e=>{const g=e.target.dataset?.g;if(g){life=+g;show()}})
+function show(){m1();m2();$('about').textContent=ARM[arm][1];$('life').value=life;$('lifeLabel').textContent=`Life ${life} of 16`;$('pull').textContent=`True pull in life ${life}: ${avg(world,life,arm).toFixed(2)}`
+if(!D)return;const l=line(),d=l[life-1];$('who').textContent=`Life ${life} writes to its heir. It measured ${d.mean.toFixed(2)} on average, and puts ${d.pconst}% on an unchanging force.`;$('page').textContent=d.page
+const L=$('ledger');L.textContent='';if(arm!=='oral'){for(const q of l.slice(0,life)){const e=document.createElement('div');e.textContent=q.line;L.append(e)}L.scrollTop=L.scrollHeight}chart()}
+const stop=()=>{clearInterval(timer);timer=0;$('play').textContent='Play'}
+$('play').onclick=()=>{if(timer)return stop();if(life===16)life=0;const step=()=>{life++;show();if(life>=16)stop()};$('play').textContent='Pause';timer=setInterval(step,2200);step()}
+$('life').oninput=e=>{stop();life=+e.target.value;show()}
+const ro=new ResizeObserver(chart);ro.observe($('chart'))
+// particles obey the same law: pull = K / r^1.5
+const cv=$('sky'),cx=cv.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,P=[]
+const put=p=>{const r=.25+1.1*Math.random(),a=TAU*Math.random(),v=Math.sqrt(1/Math.sqrt(r))*(.86+.28*Math.random());p.x=r*Math.cos(a);p.y=r*Math.sin(a);p.u=-v*Math.sin(a);p.v=v*Math.cos(a);return p}
+for(let i=0;i<700;i++)P.push(put({}))
+let k=1,seen=true,S=0;const fitc=()=>{S=Math.min(900,cv.clientWidth*devicePixelRatio);cv.width=S;cv.height=S*cv.clientHeight/cv.clientWidth;cx.fillStyle='#150a17';cx.fillRect(0,0,cv.width,cv.height)};const rc=new ResizeObserver(fitc);rc.observe(cv)
+const io=new IntersectionObserver(e=>seen=e[0].isIntersecting);io.observe(cv)
+function frame(){if(seen&&S){k+=(avg(world,life,arm)-k)*.03;const X=cv.width/2,Y=cv.height/2,Z=Math.min(X,Y)/1.75,h=.012;cx.fillStyle='rgba(21,10,23,.16)';cx.fillRect(0,0,cv.width,cv.height);cx.fillStyle='#f6cfd8'
+for(const p of P){const r=Math.hypot(p.x,p.y)+.03,a=k/r**2.5;p.u-=a*p.x*h;p.v-=a*p.y*h;p.x+=p.u*h;p.y+=p.v*h;if(r>2.6||r<.05)put(p);cx.fillRect(X+p.x*Z,Y+p.y*Z,S/420,S/420)}
+cx.fillStyle='#fff';cx.beginPath();cx.arc(X,Y,S*.008+S*.012*k,0,TAU);cx.fill()}if(!calm)requestAnimationFrame(frame)}
+setTimeout(frame,60);if(calm)setTimeout(frame,400)
+show();fetch('lives.json').then(r=>r.json()).then(j=>{D=j;life=5;show()}).catch(()=>$('who').textContent='The lives could not be loaded. Reload the page to try again.')
+}</script></body></html>
