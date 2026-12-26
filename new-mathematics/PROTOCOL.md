@@ -28,3 +28,9 @@ Written before any agent ran.
 
 *Fingerprints: the first PROTOCOL.md line in HASHES.txt is the original, before Amendment 1. To check it, hash everything above the blank line that precedes "## Amendment 1":*
 `python3 -c "import hashlib;s=open('PROTOCOL.md').read();print(hashlib.sha256(s[:s.index('\n## Amendment 1')].encode()).hexdigest())"`
+
+## Result
+- **(a) Met.** Mean beauty: agents 5.9, machine 3.5. On plain equations in at most two letters: 5.6 against 3.5. The two judges are the same model and correlate at 0.93, so treat them as about one opinion.
+- **(b) Met as written, but weakly.** One theorem (weaving 1, "commuting is transitive") scored 8 and 8 with no prior found. Its librarian also called it shallow: it follows quickly once x*y=y*x is seen to mean x*x=y*y.
+- Of nine finalists: 1 no prior found, 6 known structure but this law not found, 2 easy corollaries of known work.
+- `verdict.json` holds all scores and librarians' reports. `page/` is the gallery.

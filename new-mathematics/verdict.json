@@ -1,0 +1,1755 @@
+{
+ "result": {
+  "judges": [
+   {
+    "scores": [
+     {
+      "n": 1,
+      "score": 3,
+      "reason": "Routine local-unit style identity"
+     },
+     {
+      "n": 2,
+      "score": 8,
+      "reason": "Commutator-like pair iteration returns after three steps; striking"
+     },
+     {
+      "n": 3,
+      "score": 3,
+      "reason": "Simple cube identity, ordinary"
+     },
+     {
+      "n": 4,
+      "score": 3,
+      "reason": "Simple cube identity, ordinary"
+     },
+     {
+      "n": 5,
+      "score": 3,
+      "reason": "Squares idempotent; mild"
+     },
+     {
+      "n": 6,
+      "score": 6,
+      "reason": "Fourth power map slides across product; neat"
+     },
+     {
+      "n": 7,
+      "score": 6,
+      "reason": "One fixed point forces all fixed; pleasant"
+     },
+     {
+      "n": 8,
+      "score": 5,
+      "reason": "Absorption collapse, mildly pleasant"
+     },
+     {
+      "n": 9,
+      "score": 3,
+      "reason": "Routine absorption identity"
+     },
+     {
+      "n": 10,
+      "score": 7,
+      "reason": "Fibonacci orbit returns to reversed product; surprising"
+     },
+     {
+      "n": 11,
+      "score": 6,
+      "reason": "Right multiplication has order seven; unexpected number"
+     },
+     {
+      "n": 12,
+      "score": 6,
+      "reason": "One flexible pair forces global idempotence"
+     },
+     {
+      "n": 13,
+      "score": 3,
+      "reason": "Routine absorption-like identity"
+     },
+     {
+      "n": 14,
+      "score": 5,
+      "reason": "Left powers periodic, ten; moderately curious"
+     },
+     {
+      "n": 15,
+      "score": 2,
+      "reason": "Routine square identity"
+     },
+     {
+      "n": 16,
+      "score": 6,
+      "reason": "Clean anticommutativity from two short laws"
+     },
+     {
+      "n": 17,
+      "score": 8,
+      "reason": "Fibonacci sequence with small period in nonassociative setting"
+     },
+     {
+      "n": 18,
+      "score": 7,
+      "reason": "Medial law from one short axiom; classic"
+     },
+     {
+      "n": 19,
+      "score": 6,
+      "reason": "Right multiplications commute, from single law"
+     },
+     {
+      "n": 20,
+      "score": 3,
+      "reason": "Odd but forgettable identity"
+     },
+     {
+      "n": 21,
+      "score": 4,
+      "reason": "Product ignores left factor, collapse"
+     },
+     {
+      "n": 22,
+      "score": 6,
+      "reason": "One idempotent forces global semisymmetry"
+     },
+     {
+      "n": 23,
+      "score": 7,
+      "reason": "Commutativity from two innocuous short laws"
+     },
+     {
+      "n": 24,
+      "score": 6,
+      "reason": "Commuting pair gives short Fibonacci cycle"
+     },
+     {
+      "n": 25,
+      "score": 5,
+      "reason": "Cubes constant; clean"
+     },
+     {
+      "n": 26,
+      "score": 4,
+      "reason": "Conditional, somewhat contrived"
+     },
+     {
+      "n": 27,
+      "score": 6,
+      "reason": "Hidden cyclic symmetry of a quaternary relation"
+     },
+     {
+      "n": 28,
+      "score": 3,
+      "reason": "Power identity, ordinary"
+     },
+     {
+      "n": 29,
+      "score": 5,
+      "reason": "Symmetric swap identity, pleasant"
+     },
+     {
+      "n": 30,
+      "score": 5,
+      "reason": "Long law yields clean semisymmetry"
+     },
+     {
+      "n": 31,
+      "score": 2,
+      "reason": "Forgettable power identity"
+     },
+     {
+      "n": 32,
+      "score": 3,
+      "reason": "Squares absorb squares; mild"
+     },
+     {
+      "n": 33,
+      "score": 5,
+      "reason": "Independence of variable, but cluttered conjunction"
+     },
+     {
+      "n": 34,
+      "score": 4,
+      "reason": "Squares act alike on left; mild"
+     },
+     {
+      "n": 35,
+      "score": 4,
+      "reason": "Cube is left identity; mild"
+     },
+     {
+      "n": 36,
+      "score": 3,
+      "reason": "Routine power identity"
+     },
+     {
+      "n": 37,
+      "score": 7,
+      "reason": "Left multiplication order dividing 23ish; startling count"
+     },
+     {
+      "n": 38,
+      "score": 7,
+      "reason": "Squaring has order dividing six; surprising"
+     },
+     {
+      "n": 39,
+      "score": 5,
+      "reason": "Equal squares imply commuting; nice"
+     },
+     {
+      "n": 40,
+      "score": 5,
+      "reason": "Clean semisymmetry from messy law"
+     },
+     {
+      "n": 41,
+      "score": 7,
+      "reason": "Left multiplication order eight from short law"
+     },
+     {
+      "n": 42,
+      "score": 3,
+      "reason": "Cube right absorption, routine"
+     },
+     {
+      "n": 43,
+      "score": 3,
+      "reason": "Routine absorption identity"
+     },
+     {
+      "n": 44,
+      "score": 6,
+      "reason": "Clean Stein-like identity from short laws"
+     },
+     {
+      "n": 45,
+      "score": 6,
+      "reason": "No nontrivial such cycles; tidy"
+     },
+     {
+      "n": 46,
+      "score": 5,
+      "reason": "Order three plus opposite term; cluttered"
+     },
+     {
+      "n": 47,
+      "score": 8,
+      "reason": "Commuting is transitive; startling and memorable"
+     },
+     {
+      "n": 48,
+      "score": 4,
+      "reason": "Product ignores right factor, collapse"
+     },
+     {
+      "n": 49,
+      "score": 5,
+      "reason": "Compact cancellation to square"
+     },
+     {
+      "n": 50,
+      "score": 5,
+      "reason": "Clean semisymmetry from messy law"
+     },
+     {
+      "n": 51,
+      "score": 6,
+      "reason": "Surjectivity existence statement; unusual flavour"
+     },
+     {
+      "n": 52,
+      "score": 4,
+      "reason": "Cube is left identity"
+     },
+     {
+      "n": 53,
+      "score": 5,
+      "reason": "Left involution from a messy law"
+     },
+     {
+      "n": 54,
+      "score": 6,
+      "reason": "Conjugation-like term independent of outer variable"
+     },
+     {
+      "n": 55,
+      "score": 6,
+      "reason": "Symmetric fourth-power exchange; elegant"
+     },
+     {
+      "n": 56,
+      "score": 3,
+      "reason": "Routine cube identity"
+     },
+     {
+      "n": 57,
+      "score": 7,
+      "reason": "Commuting forces equal squares acting as identity"
+     },
+     {
+      "n": 58,
+      "score": 5,
+      "reason": "Conditional rigidity, tidy"
+     },
+     {
+      "n": 59,
+      "score": 4,
+      "reason": "Square from alternating product; mild"
+     },
+     {
+      "n": 60,
+      "score": 4,
+      "reason": "Cubes are right identities"
+     },
+     {
+      "n": 61,
+      "score": 5,
+      "reason": "Left involution from messy law"
+     },
+     {
+      "n": 62,
+      "score": 7,
+      "reason": "Unexpected four-variable cyclic permutation symmetry"
+     },
+     {
+      "n": 63,
+      "score": 6,
+      "reason": "Clean anticommutativity from short laws"
+     },
+     {
+      "n": 64,
+      "score": 5,
+      "reason": "Everything collapses to product; list-like"
+     },
+     {
+      "n": 65,
+      "score": 7,
+      "reason": "Pair iteration returns with invariant; rich, slightly long"
+     },
+     {
+      "n": 66,
+      "score": 5,
+      "reason": "Symmetric square swap, short law"
+     },
+     {
+      "n": 67,
+      "score": 7,
+      "reason": "Fibonacci period twenty-ish; startling but long"
+     },
+     {
+      "n": 68,
+      "score": 5,
+      "reason": "Squares constant from single law"
+     },
+     {
+      "n": 69,
+      "score": 5,
+      "reason": "Clean semisymmetry from single law"
+     },
+     {
+      "n": 70,
+      "score": 1,
+      "reason": "Merely restates the law"
+     },
+     {
+      "n": 71,
+      "score": 6,
+      "reason": "Right multiplication order seven; unexpected"
+     },
+     {
+      "n": 72,
+      "score": 6,
+      "reason": "Sixth left power is right identity"
+     },
+     {
+      "n": 73,
+      "score": 3,
+      "reason": "Routine rewriting identity"
+     },
+     {
+      "n": 74,
+      "score": 4,
+      "reason": "Flexible-like rebracketing, mild"
+     },
+     {
+      "n": 75,
+      "score": 4,
+      "reason": "Cube twist inverse, mild"
+     },
+     {
+      "n": 76,
+      "score": 5,
+      "reason": "Right involution from single law"
+     },
+     {
+      "n": 77,
+      "score": 4,
+      "reason": "Square from alternating term; mild"
+     }
+    ]
+   },
+   {
+    "scores": [
+     {
+      "n": 1,
+      "score": 3,
+      "reason": "Squares as right identities; ordinary single-law consequence"
+     },
+     {
+      "n": 2,
+      "score": 8,
+      "reason": "Commutator-like pair iteration returns after three steps; striking"
+     },
+     {
+      "n": 3,
+      "score": 3,
+      "reason": "Routine cube identity"
+     },
+     {
+      "n": 4,
+      "score": 3,
+      "reason": "Routine cube identity"
+     },
+     {
+      "n": 5,
+      "score": 3,
+      "reason": "Idempotent squares, modest"
+     },
+     {
+      "n": 6,
+      "score": 6,
+      "reason": "Fourth powers slide across the product; neat symmetry"
+     },
+     {
+      "n": 7,
+      "score": 5,
+      "reason": "One fixed point of fourth power forces all; pleasant"
+     },
+     {
+      "n": 8,
+      "score": 4,
+      "reason": "Absorption splits; semilattice-like behaviour"
+     },
+     {
+      "n": 9,
+      "score": 3,
+      "reason": "Routine absorption"
+     },
+     {
+      "n": 10,
+      "score": 7,
+      "reason": "Fibonacci sequence returns reversed product; surprising"
+     },
+     {
+      "n": 11,
+      "score": 5,
+      "reason": "Right multiplication has order seven; unexpected number"
+     },
+     {
+      "n": 12,
+      "score": 5,
+      "reason": "One flexible pair forces idempotence everywhere"
+     },
+     {
+      "n": 13,
+      "score": 3,
+      "reason": "Mild identity"
+     },
+     {
+      "n": 14,
+      "score": 5,
+      "reason": "Left multiplication period ten, slightly cluttered"
+     },
+     {
+      "n": 15,
+      "score": 2,
+      "reason": "Routine"
+     },
+     {
+      "n": 16,
+      "score": 6,
+      "reason": "Clean anticommutativity from two short laws"
+     },
+     {
+      "n": 17,
+      "score": 7,
+      "reason": "Fibonacci sequence with period eight or so; charming"
+     },
+     {
+      "n": 18,
+      "score": 7,
+      "reason": "Single odd law forces mediality; clean"
+     },
+     {
+      "n": 19,
+      "score": 6,
+      "reason": "Right multiplications commute from one law"
+     },
+     {
+      "n": 20,
+      "score": 3,
+      "reason": "Routine square identity"
+     },
+     {
+      "n": 21,
+      "score": 3,
+      "reason": "Collapse-type identity"
+     },
+     {
+      "n": 22,
+      "score": 6,
+      "reason": "Single idempotent forces global semisymmetry"
+     },
+     {
+      "n": 23,
+      "score": 7,
+      "reason": "Two tiny laws force commutativity; clean"
+     },
+     {
+      "n": 24,
+      "score": 5,
+      "reason": "Commuting pair gives four-cycle; pleasant"
+     },
+     {
+      "n": 25,
+      "score": 5,
+      "reason": "All cubes equal a constant"
+     },
+     {
+      "n": 26,
+      "score": 4,
+      "reason": "Conditional, somewhat technical"
+     },
+     {
+      "n": 27,
+      "score": 5,
+      "reason": "Cyclic-looking implication, intriguing but opaque"
+     },
+     {
+      "n": 28,
+      "score": 3,
+      "reason": "Routine power identity"
+     },
+     {
+      "n": 29,
+      "score": 5,
+      "reason": "Nice hidden symmetry in x and y"
+     },
+     {
+      "n": 30,
+      "score": 5,
+      "reason": "Messy law collapses to semisymmetry"
+     },
+     {
+      "n": 31,
+      "score": 2,
+      "reason": "Routine power identity"
+     },
+     {
+      "n": 32,
+      "score": 3,
+      "reason": "Routine square identity"
+     },
+     {
+      "n": 33,
+      "score": 4,
+      "reason": "Independence of y is nice, but cluttered"
+     },
+     {
+      "n": 34,
+      "score": 3,
+      "reason": "Routine"
+     },
+     {
+      "n": 35,
+      "score": 4,
+      "reason": "Cubes acting as left identity"
+     },
+     {
+      "n": 36,
+      "score": 3,
+      "reason": "Routine power identity"
+     },
+     {
+      "n": 37,
+      "score": 6,
+      "reason": "Left multiplication order dividing twenty-four; startling yet long"
+     },
+     {
+      "n": 38,
+      "score": 7,
+      "reason": "Repeated squaring has period six; surprising"
+     },
+     {
+      "n": 39,
+      "score": 5,
+      "reason": "Equal squares imply commuting; decent, conclusion cluttered"
+     },
+     {
+      "n": 40,
+      "score": 5,
+      "reason": "Messy law yields semisymmetry"
+     },
+     {
+      "n": 41,
+      "score": 6,
+      "reason": "Left multiplication order eight from short law"
+     },
+     {
+      "n": 42,
+      "score": 3,
+      "reason": "Fourth power acts as left identity"
+     },
+     {
+      "n": 43,
+      "score": 3,
+      "reason": "Collapse-type identity"
+     },
+     {
+      "n": 44,
+      "score": 7,
+      "reason": "Clean Stein-type identity from small laws"
+     },
+     {
+      "n": 45,
+      "score": 6,
+      "reason": "No nontrivial such cycles; neat"
+     },
+     {
+      "n": 46,
+      "score": 5,
+      "reason": "Order three nice; second part ugly"
+     },
+     {
+      "n": 47,
+      "score": 8,
+      "reason": "Commuting is transitive; memorable and structural"
+     },
+     {
+      "n": 48,
+      "score": 3,
+      "reason": "Collapse to unary-ish operation"
+     },
+     {
+      "n": 49,
+      "score": 3,
+      "reason": "Technical identity"
+     },
+     {
+      "n": 50,
+      "score": 4,
+      "reason": "Messy law yields semisymmetry variant"
+     },
+     {
+      "n": 51,
+      "score": 6,
+      "reason": "Surjectivity existence claim; unusual and clean"
+     },
+     {
+      "n": 52,
+      "score": 3,
+      "reason": "Cube as left identity"
+     },
+     {
+      "n": 53,
+      "score": 4,
+      "reason": "Left involution from messy law"
+     },
+     {
+      "n": 54,
+      "score": 6,
+      "reason": "Conjugation independent of conjugator; nice"
+     },
+     {
+      "n": 55,
+      "score": 6,
+      "reason": "Attractive symmetry under exchange of variables"
+     },
+     {
+      "n": 56,
+      "score": 3,
+      "reason": "Routine cube identity"
+     },
+     {
+      "n": 57,
+      "score": 5,
+      "reason": "Commuting forces equal squares; good, padded"
+     },
+     {
+      "n": 58,
+      "score": 5,
+      "reason": "Clean conditional rigidity"
+     },
+     {
+      "n": 59,
+      "score": 4,
+      "reason": "Mildly pleasant square identity"
+     },
+     {
+      "n": 60,
+      "score": 3,
+      "reason": "Cubes as right identities"
+     },
+     {
+      "n": 61,
+      "score": 4,
+      "reason": "Left involution from longer law"
+     },
+     {
+      "n": 62,
+      "score": 7,
+      "reason": "Twisted mediality from single law; startling"
+     },
+     {
+      "n": 63,
+      "score": 7,
+      "reason": "Clean anticommutativity from tiny laws"
+     },
+     {
+      "n": 64,
+      "score": 4,
+      "reason": "Useful absorption list but cluttered"
+     },
+     {
+      "n": 65,
+      "score": 7,
+      "reason": "Pair map is involution with invariant; elegant"
+     },
+     {
+      "n": 66,
+      "score": 5,
+      "reason": "Neat square swap from permutation-like law"
+     },
+     {
+      "n": 67,
+      "score": 7,
+      "reason": "Fibonacci sequence period twenty; amazing but long"
+     },
+     {
+      "n": 68,
+      "score": 4,
+      "reason": "Constant squares, familiar"
+     },
+     {
+      "n": 69,
+      "score": 4,
+      "reason": "Semisymmetry from single law"
+     },
+     {
+      "n": 70,
+      "score": 1,
+      "reason": "Restates the law"
+     },
+     {
+      "n": 71,
+      "score": 5,
+      "reason": "Right multiplication order seven; unexpected"
+     },
+     {
+      "n": 72,
+      "score": 5,
+      "reason": "Sixth power is right identity; decent"
+     },
+     {
+      "n": 73,
+      "score": 3,
+      "reason": "Technical identity"
+     },
+     {
+      "n": 74,
+      "score": 3,
+      "reason": "Technical flexible-type identity"
+     },
+     {
+      "n": 75,
+      "score": 4,
+      "reason": "Cube-inverse behaviour, mild"
+     },
+     {
+      "n": 76,
+      "score": 4,
+      "reason": "Right involution from asymmetric law"
+     },
+     {
+      "n": 77,
+      "score": 3,
+      "reason": "Technical identity"
+     }
+    ]
+   }
+  ],
+  "scores": [
+   {
+    "id": "rival-3",
+    "axioms": "x*(z*(((y*z)*z)*y)) = x",
+    "theorem": "y = y*(x*x)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "translation-2-1",
+    "axioms": "x*y = (y*x)*x; x = y*(x*(x*(y*x)))",
+    "theorem": "x*y = a & y*x = b & a*b = c & b*a = d & c*d = p & d*c = q -> p*q = x & q*p = y",
+    "s": [
+     8,
+     8
+    ],
+    "mean": 8
+   },
+   {
+    "id": "rival-14",
+    "axioms": "(y*z)*(((x*(z*y))*z)*z) = x",
+    "theorem": "y = y*(y*y)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "rival-27",
+    "axioms": "(y*((x*z)*x))*((x*z)*y) = x",
+    "theorem": "y = (y*y)*y",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "rival-22",
+    "axioms": "x*(x*(x*((z*z)*(x*y)))) = x",
+    "theorem": "y*y = (y*y)*(y*y)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "eclipse-3-3",
+    "axioms": "x = y*(((z*x)*(z*z))*(y*y))",
+    "theorem": "((x*x)*(x*x))*y = x*((y*y)*(y*y))",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "eclipse-3-2",
+    "axioms": "x = y*(((z*x)*(z*z))*(y*y))",
+    "theorem": "(x*x)*(x*x) = x -> (y*y)*(y*y) = y",
+    "s": [
+     6,
+     5
+    ],
+    "mean": 5.5
+   },
+   {
+    "id": "debt-1-3",
+    "axioms": "y*(y*x) = x*y; (x*x)*y = (x*y)*y",
+    "theorem": "x*(y*z) = y -> y*z = y & x*y = y",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "rival-18",
+    "axioms": "(z*((z*z)*y))*(z*x) = z",
+    "theorem": "y = (y*y)*(y*x)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "echo-2-1",
+    "axioms": "y*(x*(x*y)) = x; (((y*x)*y)*y)*y = x",
+    "theorem": "a*b = c & b*c = d & c*d = e & d*e = f & e*f = g & f*g = h & g*h = i & h*i = j -> i*j = b*a",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "weaving-3-1",
+    "axioms": "x*(y*((z*z)*(x*y))) = z",
+    "theorem": "((((((x*y)*y)*y)*y)*y)*y)*y = x",
+    "s": [
+     6,
+     5
+    ],
+    "mean": 5.5
+   },
+   {
+    "id": "eclipse-2-1",
+    "axioms": "x = (y*y)*(x*((z*y)*z))",
+    "theorem": "x*(y*x) = (x*y)*x -> z*z = z",
+    "s": [
+     6,
+     5
+    ],
+    "mean": 5.5
+   },
+   {
+    "id": "rival-21",
+    "axioms": "(((z*(y*x))*x)*x)*(x*x) = z",
+    "theorem": "y*x = y*(x*y)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "debt-3-1",
+    "axioms": "x*y = y*(y*x); (y*x)*x = ((x*y)*y)*y",
+    "theorem": "x*(x*(x*(x*(x*(x*(x*(x*(x*(x*y))))))))) = x*y",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "rival-28",
+    "axioms": "y*(y*(((z*x)*x)*z)) = z",
+    "theorem": "x*x = (x*x)*x",
+    "s": [
+     2,
+     2
+    ],
+    "mean": 2
+   },
+   {
+    "id": "translation-2-3",
+    "axioms": "x*y = (y*x)*x; x = y*(x*(x*(y*x)))",
+    "theorem": "x*y = y*x -> x = y",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "echo-1-1",
+    "axioms": "(y*y)*(y*x) = x; (y*(x*y))*y = x",
+    "theorem": "a*b = c & b*c = d & c*d = e & d*e = f & e*f = g & f*g = h -> g*h = a & h*a = b",
+    "s": [
+     8,
+     7
+    ],
+    "mean": 7.5
+   },
+   {
+    "id": "echo-3-3",
+    "axioms": "((y*z)*(z*(x*z)))*y = x",
+    "theorem": "(x*y)*(z*w) = (x*z)*(y*w)",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "weaving-3-2",
+    "axioms": "x*(y*((z*z)*(x*y))) = z",
+    "theorem": "(x*y)*z = (x*z)*y",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "rival-8",
+    "axioms": "((x*(x*z))*x)*(z*y) = y",
+    "theorem": "(x*x)*y = (y*y)*y",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "rival-35",
+    "axioms": "(x*z)*(((y*y)*x)*y) = y",
+    "theorem": "x*x = y*x",
+    "s": [
+     4,
+     3
+    ],
+    "mean": 3.5
+   },
+   {
+    "id": "eclipse-2-2",
+    "axioms": "x = (y*y)*(x*((z*y)*z))",
+    "theorem": "x*x = x -> y*(z*y) = z",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "debt-1-1",
+    "axioms": "y*(y*x) = x*y; (x*x)*y = (x*y)*y",
+    "theorem": "x*y = y*x",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "echo-2-3",
+    "axioms": "y*(x*(x*y)) = x; (((y*x)*y)*y)*y = x",
+    "theorem": "a*b = b*a & a*b = c & b*c = d -> c*d = a & d*a = b",
+    "s": [
+     6,
+     5
+    ],
+    "mean": 5.5
+   },
+   {
+    "id": "weaving-3-3",
+    "axioms": "x*(y*((z*z)*(x*y))) = z",
+    "theorem": "(x*x)*x = (y*y)*y",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "translation-2-2",
+    "axioms": "x*y = (y*x)*x; x = y*(x*(x*(y*x)))",
+    "theorem": "x*(x*(x*y)) = y -> (x*y)*(y*x) = x",
+    "s": [
+     4,
+     4
+    ],
+    "mean": 4
+   },
+   {
+    "id": "translation-1-1",
+    "axioms": "(((y*x)*(y*z))*x)*z = x",
+    "theorem": "((x*y)*z)*w = x -> ((u*z)*w)*y = u",
+    "s": [
+     6,
+     5
+    ],
+    "mean": 5.5
+   },
+   {
+    "id": "rival-2",
+    "axioms": "((z*y)*x)*(x*(x*x)) = z",
+    "theorem": "x = ((x*x)*x)*x",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "debt-2-3",
+    "axioms": "x*y = y*(y*x); x = (((y*x)*x)*y)*y",
+    "theorem": "((x*y)*x)*x = (((y*x)*y)*y)*y",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "rival-6",
+    "axioms": "((y*(z*(x*(y*y))))*x)*y = z",
+    "theorem": "x = (y*x)*y",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "rival-29",
+    "axioms": "(y*(x*z))*(x*(y*y)) = y",
+    "theorem": "x*x = ((x*x)*x)*x",
+    "s": [
+     2,
+     2
+    ],
+    "mean": 2
+   },
+   {
+    "id": "rival-23",
+    "axioms": "(z*y)*(z*((x*x)*(x*x))) = y",
+    "theorem": "x*x = (x*x)*(y*y)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "echo-3-1",
+    "axioms": "((y*z)*(z*(x*z)))*y = x",
+    "theorem": "y*(x*(z*y)) = w*(x*(z*w)) & ((y*x)*z)*y = ((w*x)*z)*w",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "rival-5",
+    "axioms": "x*((z*z)*(x*(x*y))) = y",
+    "theorem": "(x*x)*x = (y*y)*x",
+    "s": [
+     4,
+     3
+    ],
+    "mean": 3.5
+   },
+   {
+    "id": "rival-9",
+    "axioms": "((y*(x*(x*(y*x))))*y)*z = z",
+    "theorem": "x = (y*(y*y))*x",
+    "s": [
+     4,
+     4
+    ],
+    "mean": 4
+   },
+   {
+    "id": "rival-13",
+    "axioms": "z*(((z*z)*(y*x))*z) = z",
+    "theorem": "x = x*((x*x)*x)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "debt-2-1",
+    "axioms": "x*y = y*(y*x); x = (((y*x)*x)*y)*y",
+    "theorem": "x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*(x*y))))))))))))))))))))))) = y",
+    "s": [
+     7,
+     6
+    ],
+    "mean": 6.5
+   },
+   {
+    "id": "eclipse-3-1",
+    "axioms": "x = y*(((z*x)*(z*z))*(y*y))",
+    "theorem": "x*x = a & a*a = b & b*b = c & c*c = d & d*d = e -> e*e = x",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "weaving-1-2",
+    "axioms": "(x*y)*y = x; x*(x*y) = (x*x)*y",
+    "theorem": "x*x = y*y -> x*y = y*x & x*(x*y) = y & (x*y)*(x*y) = x*x",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "rival-15",
+    "axioms": "(((x*(z*z))*z)*(y*y))*x = y",
+    "theorem": "y = (x*y)*x",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "echo-3-2",
+    "axioms": "((y*z)*(z*(x*z)))*y = x",
+    "theorem": "a*b = c & a*c = d & a*d = e & a*e = f & a*f = g & a*g = h & a*h = i -> a*i = b",
+    "s": [
+     7,
+     6
+    ],
+    "mean": 6.5
+   },
+   {
+    "id": "rival-26",
+    "axioms": "((x*y)*(z*y))*(z*y) = x",
+    "theorem": "y = ((y*y)*y)*x",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "rival-34",
+    "axioms": "((y*x)*((z*y)*y))*(z*z) = y",
+    "theorem": "x = ((x*x)*x)*y",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "weaving-2-1",
+    "axioms": "x*(x*y) = y*y; x*((y*x)*y) = y",
+    "theorem": "(x*y)*(y*x) = x",
+    "s": [
+     6,
+     7
+    ],
+    "mean": 6.5
+   },
+   {
+    "id": "weaving-2-2",
+    "axioms": "x*(x*y) = y*y; x*((y*x)*y) = y",
+    "theorem": "x*y = z & y*z = x -> x = y & y = z",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "translation-1-2",
+    "axioms": "(((y*x)*(y*z))*x)*z = x",
+    "theorem": "((x*y)*y)*y = x & (x*x)*((x*x)*((x*x)*(x*y))) = y*x",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "weaving-1-1",
+    "axioms": "(x*y)*y = x; x*(x*y) = (x*x)*y",
+    "theorem": "x*y = y*x & y*z = z*y -> x*z = z*x",
+    "s": [
+     8,
+     8
+    ],
+    "mean": 8
+   },
+   {
+    "id": "rival-10",
+    "axioms": "(x*(y*x))*((z*y)*y) = x",
+    "theorem": "x*x = x*y",
+    "s": [
+     4,
+     3
+    ],
+    "mean": 3.5
+   },
+   {
+    "id": "echo-1-2",
+    "axioms": "(y*y)*(y*x) = x; (y*(x*y))*y = x",
+    "theorem": "(x*y)*(y*(x*y)) = x*x",
+    "s": [
+     5,
+     3
+    ],
+    "mean": 4
+   },
+   {
+    "id": "rival-12",
+    "axioms": "(y*x)*((((x*y)*y)*z)*y) = z",
+    "theorem": "y = (y*x)*x",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "translation-3-2",
+    "axioms": "(y*x)*y = x; (x*y)*y = (y*x)*x",
+    "theorem": "exists y: (x*y)*y = z",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "rival-7",
+    "axioms": "((z*z)*(x*(y*x)))*(z*x) = y",
+    "theorem": "x = ((y*y)*y)*x",
+    "s": [
+     4,
+     3
+    ],
+    "mean": 3.5
+   },
+   {
+    "id": "rival-1",
+    "axioms": "((y*(x*z))*(y*y))*z = x",
+    "theorem": "y = x*(x*y)",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "eclipse-2-3",
+    "axioms": "x = (y*y)*(x*((z*y)*z))",
+    "theorem": "(z*y)*z = (w*y)*w",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "eclipse-1-3",
+    "axioms": "x = y*(z*((x*x)*(y*z)))",
+    "theorem": "x*(y*(y*(y*y))) = y*(x*(x*(x*x)))",
+    "s": [
+     6,
+     6
+    ],
+    "mean": 6
+   },
+   {
+    "id": "rival-24",
+    "axioms": "z*((((z*x)*x)*x)*z) = z",
+    "theorem": "y = y*(y*y)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "weaving-1-3",
+    "axioms": "(x*y)*y = x; x*(x*y) = (x*x)*y",
+    "theorem": "x*y = y*x -> x*x = y*y & (x*x)*y = y & y*(x*x) = y",
+    "s": [
+     7,
+     5
+    ],
+    "mean": 6
+   },
+   {
+    "id": "translation-3-3",
+    "axioms": "(y*x)*y = x; (x*y)*y = (y*x)*x",
+    "theorem": "(x*y)*(y*x) = x -> x = y",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "rival-4",
+    "axioms": "z*(((x*x)*(y*z))*y) = x",
+    "theorem": "x*x = ((x*y)*x)*y",
+    "s": [
+     4,
+     4
+    ],
+    "mean": 4
+   },
+   {
+    "id": "rival-16",
+    "axioms": "z*(((y*y)*y)*((z*x)*x)) = z",
+    "theorem": "y = y*((x*x)*x)",
+    "s": [
+     4,
+     3
+    ],
+    "mean": 3.5
+   },
+   {
+    "id": "rival-11",
+    "axioms": "((((x*(x*y))*z)*z)*z)*y = z",
+    "theorem": "x = y*(y*x)",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "translation-1-3",
+    "axioms": "(((y*x)*(y*z))*x)*z = x",
+    "theorem": "(x*y)*(z*w) = (w*y)*(z*x)",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "weaving-2-3",
+    "axioms": "x*(x*y) = y*y; x*((y*x)*y) = y",
+    "theorem": "x*y = y*x -> x = y",
+    "s": [
+     6,
+     7
+    ],
+    "mean": 6.5
+   },
+   {
+    "id": "debt-1-2",
+    "axioms": "y*(y*x) = x*y; (x*x)*y = (x*y)*y",
+    "theorem": "x*(x*y) = x*y & (x*x)*y = x*y & (x*x)*(y*y) = x*y & (x*x)*(x*y) = x*y & (x*y)*(x*y) = x*y",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "translation-3-1",
+    "axioms": "(y*x)*y = x; (x*y)*y = (y*x)*x",
+    "theorem": "x*y = a & y*x = b & a*b = c & b*a = d -> c*d = x & d*c = y & (x*y)*y = (a*b)*b & (x*y)*y = (c*d)*d",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "rival-33",
+    "axioms": "((x*y)*z)*x = (z*x)*y",
+    "theorem": "(x*x)*y = (y*y)*x",
+    "s": [
+     5,
+     5
+    ],
+    "mean": 5
+   },
+   {
+    "id": "echo-2-2",
+    "axioms": "y*(x*(x*y)) = x; (((y*x)*y)*y)*y = x",
+    "theorem": "a*b = c & b*c = d & c*d = e & d*e = f & e*f = g & f*g = h & g*h = i & h*i = j & i*j = k & j*k = l & k*l = m & l*m = n & m*n = o & n*o = p & o*p = q & p*q = r & q*r = s & r*s = t -> s*t = a & t*a = b",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "rival-30",
+    "axioms": "z*((z*(y*y))*((z*x)*z)) = x",
+    "theorem": "x*x = y*y",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "rival-20",
+    "axioms": "(((z*z)*y)*y)*(x*z) = x",
+    "theorem": "x = y*(x*y)",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "rival-32",
+    "axioms": "(x*(x*y))*x = (x*x)*y",
+    "theorem": "(x*x)*y = (x*(x*y))*x",
+    "s": [
+     1,
+     1
+    ],
+    "mean": 1
+   },
+   {
+    "id": "eclipse-1-1",
+    "axioms": "x = y*(z*((x*x)*(y*z)))",
+    "theorem": "((((((x*y)*y)*y)*y)*y)*y)*y = x",
+    "s": [
+     6,
+     5
+    ],
+    "mean": 5.5
+   },
+   {
+    "id": "eclipse-1-2",
+    "axioms": "x = y*(z*((x*x)*(y*z)))",
+    "theorem": "x*(y*(y*(y*(y*(y*y))))) = x",
+    "s": [
+     6,
+     5
+    ],
+    "mean": 5.5
+   },
+   {
+    "id": "rival-25",
+    "axioms": "(x*(x*z))*((y*z)*(y*z)) = x",
+    "theorem": "y*(x*x) = y*(y*x)",
+    "s": [
+     3,
+     3
+    ],
+    "mean": 3
+   },
+   {
+    "id": "rival-36",
+    "axioms": "(((x*z)*x)*z)*((x*y)*z) = y",
+    "theorem": "y*((x*y)*y) = ((y*x)*y)*y",
+    "s": [
+     4,
+     3
+    ],
+    "mean": 3.5
+   },
+   {
+    "id": "rival-19",
+    "axioms": "x*(((y*y)*y)*(y*z)) = z",
+    "theorem": "x = y*(x*(x*x))",
+    "s": [
+     4,
+     4
+    ],
+    "mean": 4
+   },
+   {
+    "id": "rival-31",
+    "axioms": "(x*(x*(x*z)))*(y*z) = x",
+    "theorem": "x = (x*y)*y",
+    "s": [
+     5,
+     4
+    ],
+    "mean": 4.5
+   },
+   {
+    "id": "rival-17",
+    "axioms": "(x*(y*(y*z)))*((z*z)*z) = x",
+    "theorem": "y*y = y*(x*(x*y))",
+    "s": [
+     4,
+     3
+    ],
+    "mean": 3.5
+   }
+  ],
+  "finalists": [
+   {
+    "id": "translation-2-1",
+    "axioms": "x*y = (y*x)*x; x = y*(x*(x*(y*x)))",
+    "theorem": "x*y = a & y*x = b & a*b = c & b*a = d & c*d = p & d*c = q -> p*q = x & q*p = y",
+    "s": [
+     8,
+     8
+    ],
+    "mean": 8
+   },
+   {
+    "id": "weaving-1-1",
+    "axioms": "(x*y)*y = x; x*(x*y) = (x*x)*y",
+    "theorem": "x*y = y*x & y*z = z*y -> x*z = z*x",
+    "s": [
+     8,
+     8
+    ],
+    "mean": 8
+   },
+   {
+    "id": "echo-1-1",
+    "axioms": "(y*y)*(y*x) = x; (y*(x*y))*y = x",
+    "theorem": "a*b = c & b*c = d & c*d = e & d*e = f & e*f = g & f*g = h -> g*h = a & h*a = b",
+    "s": [
+     8,
+     7
+    ],
+    "mean": 7.5
+   },
+   {
+    "id": "echo-2-1",
+    "axioms": "y*(x*(x*y)) = x; (((y*x)*y)*y)*y = x",
+    "theorem": "a*b = c & b*c = d & c*d = e & d*e = f & e*f = g & f*g = h & g*h = i & h*i = j -> i*j = b*a",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "echo-3-3",
+    "axioms": "((y*z)*(z*(x*z)))*y = x",
+    "theorem": "(x*y)*(z*w) = (x*z)*(y*w)",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "debt-1-1",
+    "axioms": "y*(y*x) = x*y; (x*x)*y = (x*y)*y",
+    "theorem": "x*y = y*x",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "eclipse-3-1",
+    "axioms": "x = y*(((z*x)*(z*z))*(y*y))",
+    "theorem": "x*x = a & a*a = b & b*b = c & c*c = d & d*d = e -> e*e = x",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "translation-1-3",
+    "axioms": "(((y*x)*(y*z))*x)*z = x",
+    "theorem": "(x*y)*(z*w) = (w*y)*(z*x)",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   },
+   {
+    "id": "translation-3-1",
+    "axioms": "(y*x)*y = x; (x*y)*y = (y*x)*x",
+    "theorem": "x*y = a & y*x = b & a*b = c & b*a = d -> c*d = x & d*c = y & (x*y)*y = (a*b)*b & (x*y)*y = (c*d)*d",
+    "s": [
+     7,
+     7
+    ],
+    "mean": 7
+   }
+  ],
+  "library": [
+   {
+    "id": "translation-2-1",
+    "verdict": "easy corollary of known work",
+    "explanation": "The first law is the mirror of Stein's first law x(xy)=yx. The linear models found are the affine quasigroups of order 4 (x*y=wx+w^2y over GF(4)) and order 5 (2x+4y mod 5), and products. These are mirrors of two known varieties: (2,4), x.xy=yx, xy.yx=x (Padmanabhan), and (2,5), x.xy=yx, xy.y=x. The laws appear to describe their join, giving 4/5-block designs. The theorem says T(x,y)=(xy,yx) has T^4=id, checkable by hand: T fixes x+y and scales x-y by p-q, which is 1 in GF(4) and has order 4 mod 5. Caveat: that two-generated algebras embed in the 20-element product is supported by tests (41 of 45 sampled identities proved), not proved. The exact second law was not found in print.",
+    "sources": [
+     "https://dml.cz/bitstream/handle/10338.dmlcz/145942/CommentatMathUnivCarolRetro_57-2016-4_4.pdf",
+     "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/BAA97313AD9077A40A2307DA289E4D8E/S0004972700008030a.pdf/stein-quasigroups-i-combinatorial-aspects.pdf",
+     "https://arxiv.org/pdf/1509.00796"
+    ],
+    "where_to_look_next": "Pelling and Rogers, Stein quasigroups I and II (Bull. Austral. Math. Soc.); Padmanabhan, Characterization of a class of groupoids (Algebra Universalis 1); Ganter and Werner, Equational classes of Steiner systems; F. E. Bennett on short conjugate-orthogonal identities."
+   },
+   {
+    "id": "echo-2-1",
+    "verdict": "known structure, this law not found",
+    "explanation": "The only linear models found modulo n below 140 are 3x+3y mod 5 and its lift x*y=23x+3y mod 25, both idempotent and medial. The first is the known commutative (2,5)-variety. Tests suggest the free two-generated algebra is the Z/25 one (44 of 45 sampled identities proved, closure not proved). The theorem says w10=w1*w0 for w_k=w_{k-2}*w_{k-1}. In Z/25 this is a short calculation: the recurrence has roots 1 and 2, and 2^10=-1 mod 25, so w_n=A+B*2^n and w10=A-B=w1*w0; the period is 20. Goracinova-Ilieva and Markovski study exactly these sequences and periods, but for (2,q)-varieties; this is not one, since Z/25 has 5-element subalgebras. Csakany and Megyesi cover the medial models as affine modules. The law pair and half-period statement were not found.",
+    "sources": [
+     "https://dml.cz/bitstream/handle/10338.dmlcz/145942/CommentatMathUnivCarolRetro_57-2016-4_4.pdf",
+     "https://core.ac.uk/download/147063991.pdf",
+     "https://arxiv.org/pdf/2604.05754"
+    ],
+    "where_to_look_next": "Goracinova-Ilieva's 2007 Skopje thesis on (k,n)-algebras; Csakany, Varieties of affine modules (Acta Sci. Math. Szeged); Bennett, Quasigroup identities and Mendelsohn designs (Canad. J. Math.); Mendelsohn, Perfect cyclic designs."
+   },
+   {
+    "id": "eclipse-3-1",
+    "verdict": "known structure, this law not found",
+    "explanation": "These are Mendelsohn (idempotent semisymmetric) quasigroups twisted by an automorphism. The prover gives cancellation, that s(x)=x*x is an endomorphism, and (zx)(zz)=s^2(x). For s bijective (all finite models), put x.y=s^-1(x*y). Then (z.x).z=x, so '.' is a Mendelsohn quasigroup with automorphism s, and idempotent models are exactly Mendelsohn quasigroups. The law becomes u.s^2(y)=s^-4(u).y. With w this product, semisymmetry gives y.w=s^2(y).s^4(w)=s^-6(y).w, so s^6=1, which is the theorem. It is therefore a short consequence once the twist is seen. Order 6 occurs: I checked a 12-element affine model over Z[zeta_6]. Neither this single law nor the sixth-power squaring statement was found in print.",
+    "sources": [
+     "https://cmuc.karlin.mff.cuni.cz/pdf/cmuc2004/smithl.pdf",
+     "https://faculty.etsu.edu/gardnerr/Design-Theory/notes-Design-Theory-LR2/Design-Theory-LR2-3-2.pdf",
+     "https://arxiv.org/pdf/1908.06364"
+    ],
+    "where_to_look_next": "Work on semisymmetric quasigroups by J. D. H. Smith, A. Nowak, and Krapez and Petric; Mendelsohn triple systems with automorphisms; m-inverse and (r,s,t)-inverse quasigroups (Karklins, Keedwell, Shcherbacov), whose identities twist semisymmetry by a permutation; Equational Theories Project lists for laws of this shape."
+   },
+   {
+    "id": "weaving-1-1",
+    "verdict": "no prior found",
+    "explanation": "No source found for this pair of laws, but the theorem is shallow. The provers show xx is idempotent, and xy=yx iff xx=yy, so commuting is trivially an equivalence relation. One direction by hand: if xx=yy then x(xy)=(xx)y=(yy)y=y, so y(xy)=x, hence yx=y(y(xy))=(yy)(xy)=(xx)(xy)=x(x(xy))=xy. Each class {x : xx=e} is closed, commutative, satisfies (xy)y=x and has identity e, so it is a Steiner loop (known object). Models are therefore disjoint unions of Steiner loops with extra cross-class actions. They need not be quasigroups: the left-zero band xy=x is a model. The fibres are known; the glued variety was not found in the literature.",
+    "sources": [
+     "https://cambridge.org/core/services/aop-cambridge-core/content/view/CE48F6ECF893453CA8B9328C71537390/S0008414X00020873a.pdf/varieties-of-steiner-loops-and-steiner-quasigroups.pdf",
+     "https://ar5iv.arxiv.org/html/1509.06364",
+     "https://arxiv.org/pdf/1505.06609"
+    ],
+    "where_to_look_next": "Quackenbush 1976 and Mendelsohn's single groupoid identity for Steiner loops (neither read in full); literature on right-symmetric or left-alternative groupoids and left Bol-type groupoids; Plonka-type sums of Steiner loops over left-zero bands."
+   },
+   {
+    "id": "echo-3-3",
+    "verdict": "known structure, this law not found",
+    "explanation": "The theorem is the medial law. With cancellation (also proved), finite models are medial quasigroups, so Bruck-Murdoch-Toyoda gives x*y=ax+by+c over an abelian group. Solving the law forces b=-a^3, a=-1/8, a^2=4, so 255=0: x*y=-32x+128y mod 255. Hence finite models are products of x-y over Z3, 3(x+y) over Z5 (idempotent, midpoint-like) and 2x+9y over Z17, up to a shift of origin. So it is essentially Z255-modules in disguise: a direct join of well-known affine quasigroup varieties. That a short non-balanced law forces a linear form is a familiar phenomenon, as are single axioms for abelian groups of given exponent. Neither this identity nor its exponent 255 was found in print.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Medial_magma",
+     "https://ar5iv.arxiv.org/html/1505.06224",
+     "https://web.math.wisc.edu/logic/kunen/odd.pdf",
+     "https://arxiv.org/html/2512.07087v1",
+     "https://arxiv.org/pdf/1408.0991"
+    ],
+    "where_to_look_next": "Padmanabhan, Characterization of a class of groupoids (Algebra Universalis 1971; content not seen); Glukhov, Belyavskaya and Tabarov on short identities for quasigroups isotopic to abelian groups; Jezek-Kepka on medial groupoid varieties. The law has five operations, so it lies beyond the main order-4 list of the Equational Theories Project."
+   },
+   {
+    "id": "translation-1-3",
+    "verdict": "known structure, this law not found",
+    "explanation": "The theorem is the paramedial law. The prover also gives xx=yy, cancellation and mediality. With Toyoda's theorem, finite models are x*y=w(x-y) with w^2+w+1=0 (any constant is removed by shifting the origin), i.e. modules over the Eisenstein integers with twisted subtraction. Paramedial and medial are then immediate, since the coefficients w and -w have equal squares. These are abelian twisted Ward quasigroups, x*y=c.psi(x^-1 y), a class already characterised by one identity plus the quasigroup axioms, here with psi=-w. The right coefficient condition R^2+R+1=0 is also exactly that of Nowak's right Eisenstein quasigroups, (yx.x)x=y, so finite models form a unipotent subclass of those. Only this particular single law seems unrecorded.",
+    "sources": [
+     "https://ar5iv.labs.arxiv.org/html/2002.02854",
+     "https://ar5iv.labs.arxiv.org/html/1908.04966",
+     "https://ar5iv.labs.arxiv.org/html/2105.05505",
+     "https://arxiv.org/pdf/1905.05763",
+     "https://cmuc.karlin.mff.cuni.cz/pdf/cmuc1002/shcherb.pdf"
+    ],
+    "where_to_look_next": "Nowak's follow-up work on Eisenstein quasigroups; Polonijo and Chatterjea on Ward quasigroup identities; Nemec-Kepka on paramedial quasigroups (T-quasigroups); Padmanabhan and McCune on Higman-Neumann style single axioms for modules via subtraction."
+   },
+   {
+    "id": "echo-1-1",
+    "verdict": "known structure, this law not found",
+    "explanation": "Affine models on Z_n (n<50): x+y mod 3, 2x+4y mod 5, 7x+4y mod 15. With xx=x added, all 25 products of the Z_5 table are provable, so 2-generated algebras have order 5: this is the known (2,5)-variety V5' (x.xy=y, xy.y=yx) of Goracinova-Ilieva and Markovski, whose sequence w_k=w_(k-2)w_(k-1) they show has period 4 and decomposes the complete digraph. Z_3 gives Fibonacci mod 3, Pisano period 8. The full law gives w4=a*a, w5=b*b (proved), and squaring is an involution (proved), hence period 8. New at most: this two-law axiomatization covering both parts and its non-idempotent members. I did not prove that every model splits into a 3-part and a 5-part.",
+    "sources": [
+     "https://www.dml.cz/bitstream/handle/10338.dmlcz/145942/CommentatMathUnivCarolRetro_57-2016-4_4.pdf",
+     "https://arxiv.org/pdf/2604.05754",
+     "https://www.Wikipedia.com/wiki/Pisano_period"
+    ],
+    "where_to_look_next": "Goracinova-Ilieva's 2007 PhD thesis '(k,n)-Algebras, quasigroups and designs'; Padmanabhan 1972 (Algebra Universalis 1, 374-382); Couselo, Gonzalez, Markov, Nechaev on recursively differentiable quasigroups and Fibonacci periods."
+   },
+   {
+    "id": "debt-1-1",
+    "verdict": "known structure, this law not found",
+    "explanation": "The first law is Stein's law x(xy)=yx, but the models are not quasigroups apart from the trivial one. By prover, the two laws are equivalent to: xy=yx, xy=(xx)(yy), (xy)(xy)=xy, x(xy)=xy. The idempotent models are therefore exactly the 2-semilattices (Bulatov: xx=x, xy=yx, x(xy)=xy). General models are inflations of 2-semilattices: the product depends only on the squares. That explains why every size 1 to 7 occurs. So the variety is a known object plus the standard inflation construction. What I did not find is this pair of laws as a basis, or the statement that Stein's law plus (xx)y=(xy)y forces commutativity. The proof is short (about 23 prover steps), so novelty is slight.",
+    "sources": [
+     "https://arxiv.org/pdf/1501.04331",
+     "https://ora.ox.ac.uk/objects/uuid:4c35dcb3-e436-4144-a4bd-b3c19915165f",
+     "https://eudml.org/doc/276873",
+     "https://cambridge.org/core/services/aop-cambridge-core/content/view/BAA97313AD9077A40A2307DA289E4D8E/S0004972700008030a.pdf/stein-quasigroups-i-combinatorial-aspects.pdf"
+    ],
+    "where_to_look_next": "Bulatov, 'Combinatorial problems raised from 2-semilattices' (J. Algebra 2006); the literature on normalizations and inflations of varieties (Plonka, Chajda, Denecke and Wismath, Penner and Wismath); Equational Theories Project data for Stein's law."
+   },
+   {
+    "id": "translation-3-1",
+    "verdict": "easy corollary of known work",
+    "explanation": "This is the block algebra over GF(7), x*y=5x+3y. All 49 products of the 2-generated algebra follow from the two laws (prover), so every two distinct elements generate a copy of it. Models are thus Steiner systems S(2,7,v), a (2,7)-variety in the Ganter-Werner sense. Their published axioms for x*y=ax+(1-a)y, a primitive, include [x,y]_n=[y,x]_m whenever a^n+a^m=1. With a=5, n=m=2 this is exactly (xy)y=(yx)x. The other law is ordinary semisymmetry (Mendelsohn). The theorem is a set of two-variable identities, so it need only be checked in Z_7: (x,y)->(xy,yx) has order 3 there, and (xy)y=4x+4y is invariant. I did not see this exact two-law basis in print.",
+    "sources": [
+     "https://www.dml.cz/bitstream/handle/10338.dmlcz/145942/CommentatMathUnivCarolRetro_57-2016-4_4.pdf",
+     "https://arxiv.org/pdf/2106.13704",
+     "https://emis.univie.ac.at/journals/PIMB/095/11.html",
+     "https://arxiv.org/pdf/1908.06364"
+    ],
+    "where_to_look_next": "Ganter and Werner, 'Equational classes of Steiner systems' (Algebra Universalis 5, 1975) and 'Co-ordinatizing Steiner systems'; the body of Goracinova-Ilieva and Markovski 2007 on (2,7)-varieties (its PDF would not open for me; search results describe its V7 as commutative); N.S. Mendelsohn's 1969 'Combinatorial designs as models of universal algebras'."
+   }
+  ]
+ }
+}
