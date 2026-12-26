@@ -25,3 +25,6 @@ Written before any agent ran.
 - The acceptance check was too slow for theorems with long chains (`a*b=c & b*c=d ...`). `accept2.py` applies the same rules after substituting those definitions away. Used for 3 of 44 theorems (marked `accept2`).
 - Finalists for the librarians: the 9 law sets whose best theorem has the highest mean beauty, one theorem each.
 - Known weakness, noted before judging: the machine rival only produces plain equations in two letters, while agents also use if-then sentences, so judges may tell the sources apart by form.
+
+*Fingerprints: the first PROTOCOL.md line in HASHES.txt is the original, before Amendment 1. To check it, hash everything above the blank line that precedes "## Amendment 1":*
+`python3 -c "import hashlib;s=open('PROTOCOL.md').read();print(hashlib.sha256(s[:s.index('\n## Amendment 1')].encode()).hexdigest())"`
