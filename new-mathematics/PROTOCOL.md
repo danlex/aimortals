@@ -20,3 +20,8 @@ Written before any agent ran.
 **Novelty.** 3 librarians search the literature and try to show each finalist is known or an easy corollary. "No prior found" is never "new": it means only that this search found none.
 
 **Success.** (a) agents' mean beauty beats the machine's by at least 1 point; (b) at least one theorem has both judges at 7 or more AND no prior found. Report both, whatever happens.
+
+## Amendment 1 (after the inventors ran, before any judging)
+- The acceptance check was too slow for theorems with long chains (`a*b=c & b*c=d ...`). `accept2.py` applies the same rules after substituting those definitions away. Used for 3 of 44 theorems (marked `accept2`).
+- Finalists for the librarians: the 9 law sets whose best theorem has the highest mean beauty, one theorem each.
+- Known weakness, noted before judging: the machine rival only produces plain equations in two letters, while agents also use if-then sentences, so judges may tell the sources apart by form.

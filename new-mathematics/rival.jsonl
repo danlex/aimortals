@@ -1,0 +1,36 @@
+{"id": "rival-1", "axioms": "((y*(x*z))*(y*y))*z=x", "theorem": "y=x*(x*y)", "steps": 18, "spass": "proved", "ok": true}
+{"id": "rival-2", "axioms": "((z*y)*x)*(x*(x*x))=z", "theorem": "x=((x*x)*x)*x", "steps": 12, "spass": "proved", "ok": true}
+{"id": "rival-3", "axioms": "x*(z*(((y*z)*z)*y))=x", "theorem": "y=y*(x*x)", "steps": 12, "spass": "proved", "ok": true}
+{"id": "rival-4", "axioms": "z*(((x*x)*(y*z))*y)=x", "theorem": "x*x=((x*y)*x)*y", "steps": 27, "spass": "proved", "ok": true}
+{"id": "rival-5", "axioms": "x*((z*z)*(x*(x*y)))=y", "theorem": "(x*x)*x=(y*y)*x", "steps": 10, "spass": "proved", "ok": true}
+{"id": "rival-6", "axioms": "((y*(z*(x*(y*y))))*x)*y=z", "theorem": "x=(y*x)*y", "steps": 45, "spass": "no answer", "ok": true}
+{"id": "rival-7", "axioms": "((z*z)*(x*(y*x)))*(z*x)=y", "theorem": "x=((y*y)*y)*x", "steps": 34, "spass": "proved", "ok": true}
+{"id": "rival-8", "axioms": "((x*(x*z))*x)*(z*y)=y", "theorem": "(x*x)*y=(y*y)*y", "steps": 20, "spass": "proved", "ok": true}
+{"id": "rival-9", "axioms": "((y*(x*(x*(y*x))))*y)*z=z", "theorem": "x=(y*(y*y))*x", "steps": 12, "spass": "proved", "ok": true}
+{"id": "rival-10", "axioms": "(x*(y*x))*((z*y)*y)=x", "theorem": "x*x=x*y", "steps": 13, "spass": "proved", "ok": true}
+{"id": "rival-11", "axioms": "((((x*(x*y))*z)*z)*z)*y=z", "theorem": "x=y*(y*x)", "steps": 21, "spass": "proved", "ok": true}
+{"id": "rival-12", "axioms": "(y*x)*((((x*y)*y)*z)*y)=z", "theorem": "y=(y*x)*x", "steps": 14, "spass": "proved", "ok": true}
+{"id": "rival-13", "axioms": "z*(((z*z)*(y*x))*z)=z", "theorem": "x=x*((x*x)*x)", "steps": 9, "spass": "proved", "ok": true}
+{"id": "rival-14", "axioms": "(y*z)*(((x*(z*y))*z)*z)=x", "theorem": "y=y*(y*y)", "steps": 18, "spass": "no answer", "ok": true}
+{"id": "rival-15", "axioms": "(((x*(z*z))*z)*(y*y))*x=y", "theorem": "y=(x*y)*x", "steps": 16, "spass": "proved", "ok": true}
+{"id": "rival-16", "axioms": "z*(((y*y)*y)*((z*x)*x))=z", "theorem": "y=y*((x*x)*x)", "steps": 13, "spass": "proved", "ok": true}
+{"id": "rival-17", "axioms": "(x*(y*(y*z)))*((z*z)*z)=x", "theorem": "y*y=y*(x*(x*y))", "steps": 15, "spass": "proved", "ok": true}
+{"id": "rival-18", "axioms": "(z*((z*z)*y))*(z*x)=z", "theorem": "y=(y*y)*(y*x)", "steps": 10, "spass": "proved", "ok": true}
+{"id": "rival-19", "axioms": "x*(((y*y)*y)*(y*z))=z", "theorem": "x=y*(x*(x*x))", "steps": 12, "spass": "proved", "ok": true}
+{"id": "rival-20", "axioms": "(((z*z)*y)*y)*(x*z)=x", "theorem": "x=y*(x*y)", "steps": 16, "spass": "proved", "ok": true}
+{"id": "rival-21", "axioms": "(((z*(y*x))*x)*x)*(x*x)=z", "theorem": "y*x=y*(x*y)", "steps": 15, "spass": "proved", "ok": true}
+{"id": "rival-22", "axioms": "x*(x*(x*((z*z)*(x*y))))=x", "theorem": "y*y=(y*y)*(y*y)", "steps": 9, "spass": "proved", "ok": true}
+{"id": "rival-23", "axioms": "(z*y)*(z*((x*x)*(x*x)))=y", "theorem": "x*x=(x*x)*(y*y)", "steps": 12, "spass": "proved", "ok": true}
+{"id": "rival-24", "axioms": "z*((((z*x)*x)*x)*z)=z", "theorem": "y=y*(y*y)", "steps": 9, "spass": "proved", "ok": true}
+{"id": "rival-25", "axioms": "(x*(x*z))*((y*z)*(y*z))=x", "theorem": "y*(x*x)=y*(y*x)", "steps": 27, "spass": "proved", "ok": true}
+{"id": "rival-26", "axioms": "((x*y)*(z*y))*(z*y)=x", "theorem": "y=((y*y)*y)*x", "steps": 14, "spass": "proved", "ok": true}
+{"id": "rival-27", "axioms": "(y*((x*z)*x))*((x*z)*y)=x", "theorem": "y=(y*y)*y", "steps": 16, "spass": "proved", "ok": true}
+{"id": "rival-28", "axioms": "y*(y*(((z*x)*x)*z))=z", "theorem": "x*x=(x*x)*x", "steps": 11, "spass": "proved", "ok": true}
+{"id": "rival-29", "axioms": "(y*(x*z))*(x*(y*y))=y", "theorem": "x*x=((x*x)*x)*x", "steps": 10, "spass": "proved", "ok": true}
+{"id": "rival-30", "axioms": "z*((z*(y*y))*((z*x)*z))=x", "theorem": "x*x=y*y", "steps": 13, "spass": "proved", "ok": true}
+{"id": "rival-31", "axioms": "(x*(x*(x*z)))*(y*z)=x", "theorem": "x=(x*y)*y", "steps": 12, "spass": "proved", "ok": true}
+{"id": "rival-32", "axioms": "(x*(x*y))*x=(x*x)*y", "theorem": "(x*x)*y=(x*(x*y))*x", "steps": 8, "spass": "proved", "ok": true}
+{"id": "rival-33", "axioms": "((x*y)*z)*x=(z*x)*y", "theorem": "(x*x)*y=(y*y)*x", "steps": 50, "spass": "proved", "ok": true}
+{"id": "rival-34", "axioms": "((y*x)*((z*y)*y))*(z*z)=y", "theorem": "x=((x*x)*x)*y", "steps": 21, "spass": "proved", "ok": true}
+{"id": "rival-35", "axioms": "(x*z)*(((y*y)*x)*y)=y", "theorem": "x*x=y*x", "steps": 11, "spass": "proved", "ok": true}
+{"id": "rival-36", "axioms": "(((x*z)*x)*z)*((x*y)*z)=y", "theorem": "y*((x*y)*y)=((y*x)*y)*y", "steps": 74, "spass": "no answer", "ok": true}
