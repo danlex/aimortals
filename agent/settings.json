@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /home/user/.claude/tools/rsi.py stop",
+            "timeout": 150,
+            "statusMessage": "Checking the self-improvement"
+          }
+        ]
+      }
+    ]
+  }
+}

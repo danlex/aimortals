@@ -1,0 +1,95 @@
+/-- In a model with two different elements, nothing is its own square. -/
+theorem no_idempotent (law : Law α) {a b : α} (hab : a ≠ b) (x : α) : x ◇ x ≠ x := fun h =>
+  hab ((no_absorb law h a).symm.trans (no_absorb law h b))
+
+/-- So squaring moves every element round a cycle of three different elements. -/
+theorem three_cycle (law : Law α) {a b : α} (hab : a ≠ b) (x : α) :
+    S x ≠ x ∧ S (S x) ≠ x ∧ S (S x) ≠ S x ∧ S (S (S x)) = x := by
+  have f := no_idempotent law hab
+  refine ⟨f x, fun h => f x ?_, f (S x), square_cube law x⟩
+  have h3 := square_cube law x
+  rw [h] at h3
+  exact h3
+
+/-- A list without repeats, closed under a map whose cycles all have length 3, has length divisible by 3. -/
+theorem cycles_of_three {β : Type u} [DecidableEq β] (f : β → β) (h3 : ∀ x, f (f (f x)) = x)
+    (h1 : ∀ x, f x ≠ x) : ∀ (n : Nat) (L : List β), L.length = n → L.Nodup → (∀ x ∈ L, f x ∈ L) → 3 ∣ n := by
+  intro n
+  induction n using Nat.strongRecOn with
+  | ind n ih =>
+    intro L hn hd hc
+    match L, hn with
+    | [], hn => exact ⟨0, by simpa using hn.symm⟩
+    | x :: M, hn =>
+      have h2 : f (f x) ≠ x := fun h => h1 x (by have := h3 x; rw [h] at this; exact this)
+      have inj : ∀ a b, f a = f b → a = b := fun a b h => by rw [← h3 a, ← h3 b, h]
+      have m0 : x ∈ x :: M := List.mem_cons_self
+      have m1 : f x ∈ (x :: M).erase x := (hd.mem_erase_iff).2 ⟨h1 x, hc _ m0⟩
+      have d1 := hd.erase x
+      have m2 : f (f x) ∈ ((x :: M).erase x).erase (f x) :=
+        (d1.mem_erase_iff).2 ⟨h1 _, (hd.mem_erase_iff).2 ⟨h2, hc _ (hc _ m0)⟩⟩
+      have d2 := d1.erase (f x)
+      have l1 := List.length_erase_of_mem m0
+      have l2 := List.length_erase_of_mem m1
+      have l3 := List.length_erase_of_mem m2
+      have p1 := List.length_pos_of_mem m1
+      have p2 := List.length_pos_of_mem m2
+      have p0 := List.length_pos_of_mem m0
+      have key := ih (n - 3) (by omega) ((((x :: M).erase x).erase (f x)).erase (f (f x)))
+        (by omega) (d2.erase _) (by
+          intro y hy
+          rw [d2.mem_erase_iff, d1.mem_erase_iff, hd.mem_erase_iff] at hy ⊢
+          obtain ⟨a, b, c, d⟩ := hy
+          exact ⟨fun h => b (inj _ _ h), fun h => c (inj _ _ h),
+            fun h => a (by rw [← h, h3]), hc y d⟩)
+      omega
+
+/-- The size of a finite model with at least two elements is a multiple of three. -/
+theorem size_dvd (n : Nat) [Magma (Fin n)] (law : Law (Fin n)) (hn : 2 ≤ n) : 3 ∣ n := by
+  have hab : (⟨0, by omega⟩ : Fin n) ≠ ⟨1, by omega⟩ := by simp
+  have mem : ∀ x : Fin n, x ∈ List.finRange n := fun x =>
+    List.mem_iff_getElem.2 ⟨x.1, by simp, by simp⟩
+  have nd : (List.finRange n).Nodup := by
+    unfold List.Nodup
+    rw [List.pairwise_iff_getElem]
+    intro i j hi hj hij
+    simp [Fin.ext_iff]
+    omega
+  exact cycles_of_three S (square_cube law) (fun x => (three_cycle law hab x).1) n (List.finRange n)
+    (List.length_finRange) nd (fun x _ => mem _)
+
+/-- Same block: the smallest model. -/
+def B : Fin 3 → Fin 3 → Fin 3
+  | 0, 0 => 1 | 0, 1 => 0 | 0, 2 => 1
+  | 1, 0 => 2 | 1, 1 => 2 | 1, 2 => 1
+  | 2, 0 => 2 | 2, 1 => 0 | 2, 2 => 0
+
+/-- Different blocks: `true` means the left element's block. -/
+def D : Fin 3 → Fin 3 → Bool × Fin 3
+  | 0, 0 => (false, 1) | 0, 1 => (true, 1) | 0, 2 => (false, 1)
+  | 1, 0 => (true, 2) | 1, 1 => (false, 0) | 1, 2 => (false, 0)
+  | 2, 0 => (false, 2) | 2, 1 => (false, 2) | 2, 2 => (true, 0)
+
+/-- Any set `ι` of blocks of three gives a magma. -/
+def Blocks (ι : Type u) := ι × Fin 3
+
+instance (ι : Type u) [DecidableEq ι] : Magma (Blocks ι) where
+  op p q := if p.1 = q.1 then (p.1, B p.2 q.2)
+    else (if (D p.2 q.2).1 then p.1 else q.1, (D p.2 q.2).2)
+
+/-- It always satisfies the law, so every multiple of three is the size of a model. -/
+theorem blocks_law (ι : Type u) [DecidableEq ι] : Law (Blocks ι) := by
+  have e : ∀ i : Fin 3, i = 0 ∨ i = 1 ∨ i = 2 := by decide
+  rintro ⟨i, a⟩ ⟨j, b⟩ ⟨k, c⟩
+  by_cases h1 : i = j <;> by_cases h2 : i = k <;> by_cases h3 : j = k <;>
+    rcases e a with rfl | rfl | rfl <;> rcases e b with rfl | rfl | rfl <;>
+    rcases e c with rfl | rfl | rfl <;>
+    simp_all [Magma.op, B, D, eq_comm]
+
+end AlgebraOfThrees
+
+#print axioms AlgebraOfThrees.no_absorb
+#print axioms AlgebraOfThrees.no_commute
+#print axioms AlgebraOfThrees.three_cycle
+#print axioms AlgebraOfThrees.size_dvd
+#print axioms AlgebraOfThrees.blocks_law

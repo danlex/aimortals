@@ -1,0 +1,22 @@
+/-
+The algebra of threes: x = ((y ◇ x) ◇ x) ◇ (z ◇ ((z ◇ x) ◇ z))
+
+Lean 4, no Mathlib. Check with:  lean AlgebraOfThrees.lean
+The three long proofs were found by E prover and translated step by step by `e2lean.py`.
+Each step lists the exact instances it uses, and Lean's kernel checks it.
+-/
+set_option linter.unusedVariables false
+namespace AlgebraOfThrees
+
+class Magma (α : Type u) where
+  op : α → α → α
+infixl:65 " ◇ " => Magma.op
+
+variable {α : Type u} [Magma α]
+
+/-- The one law. -/
+def Law (α : Type u) [Magma α] : Prop := ∀ x y z : α, x = ((y ◇ x) ◇ x) ◇ (z ◇ ((z ◇ x) ◇ z))
+
+/-- Squaring. -/
+def S (x : α) : α := x ◇ x
+
