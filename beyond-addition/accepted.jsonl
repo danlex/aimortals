@@ -1,0 +1,44 @@
+{"id": "weaving-4-1", "axioms": "x*((y*y)*y)=y*x; (x*y)*((x*x)*y)=y", "theorem": "x*x=a & a*a=b & b*b=c & c*c=x -> y=z", "steps": 50, "spass": "proved", "smallest": 5, "gold": true, "ok": true}
+{"id": "weaving-5-2", "axioms": "x*(x*y)=x; (x*y)*x=(y*x)*y", "theorem": "exists w: w*x=w & w*y=w", "steps": 16, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "weaving-6-3", "axioms": "x*y=y*x; (x*y)*(x*(x*x))=x", "theorem": "x*y=x -> x*x=x", "steps": 15, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-5-1", "axioms": "(x*y)*(x*x)=x ; (x*x)*x=y*(x*y)", "theorem": "y*(x*y)=w*(z*w)", "steps": 19, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-6-2", "axioms": "x*(x*(y*x))=x ; (x*y)*(y*x)=y", "theorem": "b*a=c & c*b=d & d*c=a & a*d=b -> a=b", "steps": 22, "spass": "proved", "smallest": 5, "gold": true, "ok": true}
+{"id": "debt-4-3", "axioms": "(x*y)*x=x; x*y=((y*y)*x)*(x*x)", "theorem": "x*y=y*y -> x=y", "steps": 17, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "debt-6-1", "axioms": "x*(x*y)=x; (x*y)*x=(y*x)*y", "theorem": "exists z: z*x=z & z*y=z", "steps": 16, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "eclipse-4-2", "axioms": "x*(x*(x*y)) = y*x; x = (x*y)*(x*(x*x))", "theorem": "x*y=x -> z=w", "steps": 20, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "eclipse-5-3", "axioms": "((x*y)*(y*(x*y)))*x = y; x*(y*y) = x", "theorem": "x*y=z*z -> x=y", "steps": 19, "spass": "proved", "smallest": 4, "gold": true, "ok": true}
+{"id": "translation-4-2", "axioms": "x*(x*y)=x; (y*x)*((x*y)*(y*x))=x", "theorem": "x*y=a & y*x=b & a*b=c & b*a=d -> x*b=c & b*c=x & c*x=b & b*x=b & c*b=c & x*c=x", "steps": 27, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "translation-5-3", "axioms": "x*y=y*x; x=(x*y)*((x*x)*(x*x))", "theorem": "x*y=a & a*a=b & b*b=c -> c*x=a & c*y=a", "steps": 20, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "weaving-4-2", "axioms": "x*((y*y)*y)=y*x; (x*y)*((x*x)*y)=y", "theorem": "x*x=a & a*a=b & b*b=c & (c*c)*(c*c)=x -> x*a=x & x*b=a & x*c=c*c & x*(c*c)=c*c", "steps": 39, "spass": "proved", "smallest": 5, "gold": true, "ok": true}
+{"id": "weaving-5-3", "axioms": "x*(x*y)=x; (x*y)*x=(y*x)*y", "theorem": "x*y=y*x -> x=y", "steps": 15, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-4-1", "axioms": "(x*x)*((x*x)*y)=x ; x*(y*y)=y*(x*x)", "theorem": "x*y=y*x -> x=y", "steps": 29, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-5-2", "axioms": "(x*y)*(x*x)=x ; (x*x)*x=y*(x*y)", "theorem": "a*b=b & c*d=d -> b=d", "steps": 25, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-6-3", "axioms": "x*(x*(y*x))=x ; (x*y)*(y*x)=y", "theorem": "(x*y)*x=x -> x*y=x & x*(y*x)=y & (y*x)*x=x", "steps": 17, "spass": "proved", "smallest": 5, "gold": true, "ok": true}
+{"id": "debt-5-1", "axioms": "x=(x*y)*(x*x); x*(x*x)=y*(x*y)", "theorem": "x*(y*x)=z*(w*z)", "steps": 25, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "debt-6-2", "axioms": "x*(x*y)=x; (x*y)*x=(y*x)*y", "theorem": "x*y=x*z & y*x=z*x -> y=z", "steps": 18, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "eclipse-4-3", "axioms": "x*(x*(x*y)) = y*x; x = (x*y)*(x*(x*x))", "theorem": "(x*x)*y=x*(y*y) -> x=y", "steps": 51, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "eclipse-6-1", "axioms": "x*y=y*x; (x*y)*(x*(x*x))=x", "theorem": "x*x=x & y*y=y & (x*y)*(x*y)=x*y -> x=y", "steps": 19, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "translation-4-3", "axioms": "x*(x*y)=x; (y*x)*((x*y)*(y*x))=x", "theorem": "(x*y)*y=x*y", "steps": 12, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "translation-6-1", "axioms": "x=((y*x)*x)*(z*((z*x)*z))", "theorem": "x*x=a & a*a=b -> b*b=x & x*a=x & x*b=a & a*x=b", "steps": 59, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "weaving-4-3", "axioms": "x*((y*y)*y)=y*x; (x*y)*((x*x)*y)=y", "theorem": "x*y=y*x & x*(x*x)=x", "steps": 18, "spass": "proved", "smallest": 5, "gold": true, "ok": true}
+{"id": "weaving-6-1", "axioms": "x*y=y*x; (x*y)*(x*(x*x))=x", "theorem": "a*a=b & b*b=c -> c*c=a & a*b=c & b*c=a & c*a=b", "steps": 32, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-4-2", "axioms": "(x*x)*((x*x)*y)=x ; x*(y*y)=y*(x*x)", "theorem": "a*b=b & b*c=c -> c*a=a", "steps": 36, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-5-3", "axioms": "(x*y)*(x*x)=x ; (x*x)*x=y*(x*y)", "theorem": "a*b=a -> a=b", "steps": 30, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "debt-4-1", "axioms": "(x*y)*x=x; x*y=((y*y)*x)*(x*x)", "theorem": "x*y=x -> z=w", "steps": 20, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "debt-5-2", "axioms": "x=(x*y)*(x*x); x*(x*x)=y*(x*y)", "theorem": "x*x=x & y*y=y -> x=y", "steps": 16, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "debt-6-3", "axioms": "x*(x*y)=x; (x*y)*x=(y*x)*y", "theorem": "x*y=x -> exists z: y*z=y & z*x=z", "steps": 15, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "eclipse-5-1", "axioms": "((x*y)*(y*(x*y)))*x = y; x*(y*y) = x", "theorem": "y*x=x -> x*y=x", "steps": 12, "spass": "proved", "smallest": 4, "gold": true, "ok": true}
+{"id": "eclipse-6-2", "axioms": "x*y=y*x; (x*y)*(x*(x*x))=x", "theorem": "((x*x)*(x*x))*((x*x)*(x*x))=x", "steps": 17, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "translation-5-1", "axioms": "x*y=y*x; x=(x*y)*((x*x)*(x*x))", "theorem": "x*x=a & a*a=b -> b*b=x & x*a=b & a*b=x & b*x=a", "steps": 22, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "translation-6-2", "axioms": "x=((y*x)*x)*(z*((z*x)*z))", "theorem": "x*y=y*x -> x=y", "steps": 59, "spass": "no answer", "smallest": 3, "gold": true, "ok": true}
+{"id": "weaving-5-1", "axioms": "x*(x*y)=x; (x*y)*x=(y*x)*y", "theorem": "x*y=x & y*x=z -> y*z=y & z*x=z & z*y=x & x*z=y", "steps": 18, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "weaving-6-2", "axioms": "x*y=y*x; (x*y)*(x*(x*x))=x", "theorem": "x*x=x & y*y=y & (x*y)*(x*y)=x*y -> x=y", "steps": 19, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-4-3", "axioms": "(x*x)*((x*x)*y)=x ; x*(y*y)=y*(x*x)", "theorem": "a*b=a -> y=z", "steps": 35, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "echo-6-1", "axioms": "x*(x*(y*x))=x ; (x*y)*(y*x)=y", "theorem": "b*a=c & c*b=d -> c*d=c", "steps": 14, "spass": "proved", "smallest": 5, "gold": true, "ok": true}
+{"id": "debt-4-2", "axioms": "(x*y)*x=x; x*y=((y*y)*x)*(x*x)", "theorem": "((x*x)*(x*x))*((x*x)*(x*x))=x", "steps": 11, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "debt-5-3", "axioms": "x=(x*y)*(x*x); x*(x*x)=y*(x*y)", "theorem": "(y*(z*y))*x=x*x", "steps": 14, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "eclipse-4-1", "axioms": "x*(x*(x*y)) = y*x; x = (x*y)*(x*(x*x))", "theorem": "x*y=a & y*a=b -> a*b=y & b*y=a", "steps": 66, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "eclipse-5-2", "axioms": "((x*y)*(y*(x*y)))*x = y; x*(y*y) = x", "theorem": "x*x=y*y", "steps": 13, "spass": "proved", "smallest": 4, "gold": true, "ok": true}
+{"id": "translation-4-1", "axioms": "x*(x*y)=x; (y*x)*((x*y)*(y*x))=x", "theorem": "x*y=a & y*x=b & a*b=c & b*a=d -> c*d=y & d*c=x", "steps": 24, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "translation-5-2", "axioms": "x*y=y*x; x=(x*y)*((x*x)*(x*x))", "theorem": "x*x=x & y*y=y & (x*y)*(x*y)=x*y -> x=y", "steps": 19, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "translation-6-3", "axioms": "x=((y*x)*x)*(z*((z*x)*z))", "theorem": "x*y=y -> x=z", "steps": 51, "spass": "no answer", "smallest": 3, "gold": true, "ok": true}

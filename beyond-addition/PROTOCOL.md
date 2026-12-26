@@ -20,3 +20,13 @@ Written before any agent ran.
 **Success.** (a) agents' mean beauty beats the machine's by at least 1 point; (b) at least one theorem has both judges at 7 or more and no prior found, and its librarian does not call it an easy consequence of known work. Also reported: number of gold theorems, and beauty compared with last round (not a fair test, since judges changed).
 
 **The canvas** is unchanged: optional, unscored, immortal.
+
+## Before judging (nothing above was changed)
+All 44 agent theorems were accepted. The rival found more accepted theorems than needed, so 44 were drawn at random (seed 5) to match. Judge 2 is a different, smaller model than judge 1. Finalists: best 9 distinct law sets, one theorem each.
+
+## Result (added after judging)
+Both success conditions were met: (a) agents 6.17, machine 2.68; (b) `translation-6-3`, judges 8 and 7, no prior found. 44 of 44 agent theorems were gold, and 5 of the 44 sampled rival theorems (12 of all 93 the rival found).
+- Three of the 15 agents (`weaving-6`, `echo-6`, `eclipse-6`) read `rival.py`, though not its output. Without them the agents' mean is 6.22.
+- `weaving-5` and `debt-6` have the same laws, as do `weaving-6` and `eclipse-6`: 13 distinct law sets.
+- SPASS could not prove `translation-6-2` and `translation-6-3` alone. `replay.py` has it recheck every inference of E prover's proofs, and all passed.
+- The hash of this file in `HASHES.txt` covers the text before these additions.

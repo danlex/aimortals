@@ -1,0 +1,44 @@
+{"id": "rival-1", "axioms": "y*(y*(x*y))=x*x; y*((x*x)*x)=y", "theorem": "x*y=y -> y*((x*x)*y)=((x*x)*x)*y", "steps": 21, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-2", "axioms": "(y*(y*y))*x=x*x; (y*y)*(y*x)=y", "theorem": "x*y=x -> y*(x*x)=((x*x)*y)*y", "steps": 21, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-3", "axioms": "y*((x*y)*y)=x*x; (y*x)*y=y", "theorem": "x*x=x -> x*(y*(y*y))=(y*x)*(x*x)", "steps": 21, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-4", "axioms": "((y*y)*y)*y=x*x; (x*(y*x))*x=x", "theorem": "x*x=x -> x*(x*y)=((x*x)*x)*y", "steps": 17, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-5", "axioms": "(x*(x*x))*y=y; (x*y)*(x*y)=x*x", "theorem": "x*x=x -> (y*(x*y))*x=y*(x*y)", "steps": 15, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-6", "axioms": "y*((x*x)*x)=y; (y*y)*(x*y)=x*x", "theorem": "x*y=y -> (y*(x*x))*y=((y*y)*y)*x", "steps": 19, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-7", "axioms": "((y*x)*y)*y=x*x; y*((x*y)*x)=y", "theorem": "x*y=y*x -> (y*y)*x=(x*(x*x))*x", "steps": 25, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-8", "axioms": "x*((y*y)*y)=x; y*(y*(y*y))=x*x", "theorem": "x*x=x -> x*(y*y)=(y*(y*x))*y", "steps": 17, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-9", "axioms": "(x*x)*(x*y)=x; ((x*x)*x)*y=y*y", "theorem": "x*x=x -> x*((y*y)*y)=x*(y*(x*y))", "steps": 17, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-10", "axioms": "y*((y*y)*x)=y; y*(y*(x*y))=x*x", "theorem": "((x*x)*x)*x=x*x", "steps": 18, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-11", "axioms": "y*(y*(x*y))=x*x; (x*x)*y=y", "theorem": "y*y=x*x", "steps": 13, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-12", "axioms": "(y*(y*y))*y=x*x; x*((y*x)*y)=x", "theorem": "x*((y*y)*x)=x", "steps": 13, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-13", "axioms": "y*((x*x)*y)=y; (y*(x*y))*y=x*x", "theorem": "(y*(x*x))*y=x*x", "steps": 14, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-14", "axioms": "(x*(x*x))*y=y; y*(x*(y*y))=x*x", "theorem": "x*x=x -> (x*y)*x=y*(y*(x*y))", "steps": 20, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-15", "axioms": "(x*y)*x=x; y*(x*(y*y))=x*x", "theorem": "x*(y*(y*y))=x*x", "steps": 16, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-16", "axioms": "(x*(x*x))*y=y*y; (x*x)*(x*y)=x", "theorem": "x*x=x -> ((x*x)*x)*y=((x*x)*y)*y", "steps": 17, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-17", "axioms": "(x*y)*(y*y)=y; (y*y)*x=x*(x*y)", "theorem": "x*x=x -> ((y*y)*y)*y=(x*(y*x))*y", "steps": 22, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-18", "axioms": "(y*(y*x))*y=y; y*(x*y)=x*x", "theorem": "x*(y*(y*y))=x*x", "steps": 19, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-19", "axioms": "x*((y*x)*x)=x; ((y*y)*x)*y=x*x", "theorem": "y*(y*y)=y", "steps": 12, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-20", "axioms": "y*((y*x)*y)=x*x; (y*(x*x))*y=y", "theorem": "x*y=x -> (y*y)*x=(x*x)*(x*y)", "steps": 19, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-21", "axioms": "x*((y*y)*y)=x*(y*x); ((y*y)*x)*x=x", "theorem": "x*((y*y)*x)=x*(x*x)", "steps": 18, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "rival-22", "axioms": "(x*(x*y))*x=x; y*(y*(x*y))=x*x", "theorem": "x*x=x -> (y*y)*(y*x)=(y*(x*y))*x", "steps": 17, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-23", "axioms": "y*(x*(x*x))=y; (y*(x*x))*y=x*y", "theorem": "x*x=x -> x*(y*y)=x*(x*y)", "steps": 17, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "rival-24", "axioms": "y*((x*x)*y)=x*x; (y*(y*y))*x=x", "theorem": "x*(x*(y*y))=x*x", "steps": 16, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-25", "axioms": "((y*x)*x)*y=x*x; y*((y*x)*y)=y", "theorem": "x*x=y*y -> y*(x*(x*x))=(y*x)*(y*y)", "steps": 30, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-26", "axioms": "(x*(x*x))*y=y; x*(x*(y*y))=x*x", "theorem": "(x*x)*(y*y)=x*x", "steps": 15, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-27", "axioms": "(y*(y*y))*x=x; y*(x*y)=x*x", "theorem": "x*y=y*x -> ((y*y)*y)*y=(x*y)*(x*x)", "steps": 16, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-28", "axioms": "(x*(x*x))*y=y; y*((y*y)*y)=x*x", "theorem": "x*x=x -> (x*x)*x=x*(y*(y*y))", "steps": 18, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-29", "axioms": "((y*y)*y)*x=x*x; x*((x*x)*y)=x", "theorem": "((x*x)*y)*y=x*x", "steps": 28, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-30", "axioms": "(x*(y*y))*y=(y*x)*y; y*(y*(x*x))=y", "theorem": "x*x=x -> (x*x)*x=((y*x)*x)*y", "steps": 25, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "rival-31", "axioms": "(y*x)*(x*x)=x; (x*x)*y=y*(x*x)", "theorem": "x*x=x -> x*((x*x)*y)=((x*y)*x)*x", "steps": 19, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-32", "axioms": "y*((x*y)*y)=y; (y*x)*y=x*x", "theorem": "x*x=x -> ((y*x)*y)*y=(y*x)*(y*x)", "steps": 21, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-33", "axioms": "(y*(x*y))*y=x*x; y*((y*y)*x)=y", "theorem": "x*x=y*y -> (x*y)*(x*y)=x*(x*(x*x))", "steps": 29, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-34", "axioms": "y*((y*x)*y)=y; ((y*x)*x)*y=x*x", "theorem": "(y*(y*y))*y=x*x", "steps": 25, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-35", "axioms": "y*(y*(x*x))=x*y; (y*x)*(y*y)=y", "theorem": "x*x=x -> (x*x)*x=(y*x)*y", "steps": 19, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-36", "axioms": "y*((y*y)*x)=y; y*((y*x)*x)=x*(x*y)", "theorem": "((y*y)*y)*y=x*x", "steps": 21, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-37", "axioms": "y*(y*(y*x))=x*y; (y*x)*(y*y)=y", "theorem": "x*x=x -> y*y=(x*y)*y", "steps": 18, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-38", "axioms": "(y*x)*(x*x)=x; ((y*y)*x)*x=x*y", "theorem": "x*(y*(y*y))=x*x", "steps": 47, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-39", "axioms": "y*((y*y)*x)=y; ((y*y)*x)*x=x*x", "theorem": "x*((y*y)*x)=x", "steps": 20, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-40", "axioms": "x*(x*(y*y))=x; ((x*x)*x)*y=(y*x)*y", "theorem": "y*y=x*x", "steps": 17, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "rival-41", "axioms": "(y*x)*(x*x)=x; ((x*y)*x)*x=x*y", "theorem": "x*x=x -> x*((x*x)*x)=x*(x*(x*y))", "steps": 15, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-42", "axioms": "(y*(x*x))*x=x; x*((x*y)*x)=x*y", "theorem": "x*y=y*x -> (y*y)*(y*y)=y*(y*x)", "steps": 22, "spass": "proved", "smallest": 3, "gold": true, "ok": true}
+{"id": "rival-43", "axioms": "y*((y*y)*x)=y; (y*(y*y))*y=x*x", "theorem": "(x*x)*(x*y)=x*x", "steps": 16, "spass": "proved", "smallest": 2, "gold": false, "ok": true}
+{"id": "rival-44", "axioms": "(y*x)*x=(x*y)*y; (x*(y*y))*y=y", "theorem": "y*(y*(y*y))=x*x", "steps": 20, "spass": "proved", "smallest": 2, "gold": false, "ok": true}

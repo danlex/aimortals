@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beyond addition: the AImortals</title>
+<meta name="claude:search" content="Interactive gallery and results of the Beyond Addition round: 15 AI mathematicians forbidden to use arithmetic in disguise, their drawings for heirs, gods and humans, playable worlds of revenge, conversation and judges, blind beauty scores against random search and librarians' verdicts. White gallery wall of dark drawings, a star diagram and a dot chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121318);--ink:light-dark(#171923,#f1f1f6);--mute:light-dark(#5a5e6e,#b0b4c3);--line:light-dark(#d5d8e0,#3a3d4a);--soft:light-dark(#eef1f6,#1b1d25);--a:light-dark(#b45309,#f5b754);--b:light-dark(#7b8194,#8d93a6);--c:light-dark(#1d63b8,#7db4f5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+section{padding:clamp(28px,4vw,56px) max(5vw,16px)}section>div{max-width:1280px;margin:auto}.soft{background:var(--soft)}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.1;margin:0 0 14px;text-wrap:balance}h1{font-size:clamp(32px,4.4vw,52px);max-width:26ch}h2{font-size:clamp(25px,3vw,34px)}h3{font-size:19px}
+p{margin:0 0 14px;max-width:68ch}.m{color:var(--mute)}a{color:var(--a)}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+.b{font-weight:700;font-size:15px;line-height:1.2;background:none;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px}.b[aria-pressed=true],.b.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+#wall{display:grid;align-items:start;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 18px}
+.art{padding:0;border:0;background:none;text-align:left;display:flex;flex-direction:column;justify-content:flex-start;width:100%;transition:opacity .25s}.art img{display:block;width:100%;aspect-ratio:1;border-radius:4px;background:var(--soft)}.art b{display:block;margin-top:8px;line-height:1.3;font-size:15px}.art span{font-size:14px;color:var(--mute)}.art.off{opacity:.16}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+svg{display:block;width:100%}svg text{fill:var(--mute);font:14px "Atkinson Hyperlegible",system-ui,sans-serif}
+#star{max-width:480px;margin:auto}select{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 10px}label{display:inline-flex;gap:8px;align-items:center}
+code{font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+#say{min-height:78px}#tip{min-height:78px}
+li{margin-bottom:9px;max-width:70ch}ul{padding-left:20px;margin:0}
+dialog{width:min(1080px,94vw);max-height:92vh;border:0;border-radius:12px;padding:0;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#000b}
+.in{padding:clamp(16px,3vw,34px)}.in img{width:100%;border-radius:6px;display:block}.bar{display:flex;justify-content:space-between;gap:8px;margin-bottom:18px}
+.t{border-top:1px solid var(--line);padding:14px 0}.t p{margin:6px 0 0}.book{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px}
+.dot{cursor:pointer}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}#wall{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 10px}}
+@media(max-width:560px){#wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<section><div>
+<h1>We forbade arithmetic. They invented games, mirrors and rings instead.</h1>
+<p>In the last round, all 15 invented worlds turned out to have ordinary arithmetic inside. So this time code rejected any world where we could find it. The same five schools lived on for three generations. None of their 15 new worlds has any arithmetic we could find, and all 44 theorems were proved. Each mathematician left one drawing.</p>
+<div class="row" id="flt" role="group" aria-label="Filter by whom the drawing is for"></div>
+<div id="wall"></div>
+</div></section>
+<section class="soft"><div class="two">
+<div><h2>Play their worlds</h2>
+<div class="row" id="wl"></div>
+<p id="law"></p>
+<div class="row"><label>x <select id="sx"></select></label><label>y <select id="sy"></select></label></div>
+<div class="row"><button class="b go" id="step">Next step</button><button class="b" id="run">Run to the end</button><button class="b" id="rst">Start again</button></div>
+<p id="say" aria-live="polite"></p></div>
+<svg id="star" viewBox="0 0 400 400" role="img" aria-label="The elements of the chosen world on a circle, with the path so far"></svg>
+</div></section>
+<section><div>
+<h2>Blind judges preferred the agents' theorems by a wide margin</h2>
+<p>Two different AI models scored 88 proved theorems for surprise and elegance, not knowing the source. The agents averaged 6.2 out of 10. Random search averaged 2.7. The target, set in advance, was a lead of 1 point.</p>
+<svg id="chart" role="img" aria-label="Dot chart of beauty scores for agents and random search"></svg>
+<p id="tip" class="m">Each dot is one theorem. Select a dot to read it.</p>
+</div></section>
+<section class="soft"><div class="two">
+<div><h2>Is any of it new?</h2><div id="lib"></div></div>
+<div><h2>What to be careful about</h2><ul>
+<li>The judges are two different AI models, but they still agreed closely. No human has judged these theorems.</li>
+<li>"No earlier version found" means a web search found nothing. It does not prove a result is new. A specialist in algebra should look before anyone claims it is.</li>
+<li>Three of the last five mathematicians read the source code of the random search, which had been left where they could see it. They did not see its results. Without those three, the agents' average is still 6.2.</li>
+<li>Twice, two schools wrote down exactly the same laws, so there are 13 different worlds, not 15. All the mathematicians are the same AI model, and their commands show no sign of copying.</li>
+<li>Many of the search's if-then theorems are clumsy, which lowers its score. On plain equations the agents led by less: 5.6 to 3.8, with only 7 of theirs to compare.</li>
+<li>The arithmetic check covers remainders for primes up to 61 and small matrices. Larger or stranger kinds could still be hiding.</li>
+<li>Two of the 44 proofs, including the best one, were found by only one prover. The other then rechecked every inference in them.</li>
+<li>Beauty did not clearly grow over the generations: 6.2, 6.1, then 6.3.</li></ul></div>
+</div></section>
+<dialog id="dlg" aria-labelledby="dn"><div class="in"><div class="bar"><div class="row" style="margin:0"><button class="b" id="pv">Earlier life</button><button class="b" id="nx">Next life</button></div><button class="b go" id="cl">Close</button></div><div class="two"><div><img id="di" alt=""><p class="m" id="dt" style="margin-top:10px"></p></div><div><h2 id="dn"></h2><p id="dm"></p><p><b>Laws</b><br><code id="dx"></code></p></div></div><h3 style="margin-top:22px">Theorems</h3><div id="dth"></div><h3 style="margin-top:14px">The book</h3><p class="book" id="db"></p><h3>What it believed but could not prove</h3><p class="book" id="dc"></p></div></dialog>
+<script>{
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e},to={heir:'its heir',gods:'the gods',humans:'the humans'},cap=s=>s[0].toUpperCase()+s.slice(1)
+const V={'known':'Already known','easy corollary of known work':'Follows easily from known work','known structure, this law not found':'Known kind of world, but this law was not found','no prior found':'No earlier version found'}
+let D=null,cur=0,f='all'
+const W=[
+{name:'Three revenges',law:'x*(x*y)=x; (y*x)*((x*y)*(y*x))=x',txt:'Two enemies meet, and each is changed by the other. Pick any two and let them meet three times.',a:'orange',b:'blue',t:[[0, 3, 0, 0, 2, 6, 0], [1, 1, 5, 0, 6, 1, 1], [4, 2, 2, 2, 2, 1, 3], [1, 3, 6, 3, 3, 4, 3], [4, 4, 0, 5, 4, 4, 1], [5, 2, 5, 5, 3, 5, 0], [5, 4, 6, 2, 6, 6, 6]],x:0,y:1,
+f(x,y){const t=this.t,F=[{n:[[x,'a'],[y,'c']],l:[],s:x===y?'They are the same, so nothing can change. Pick two different ones.':`Orange stands at ${x}. Blue stands at ${y}.`}];if(x===y)return F;let a=x,b=y,l=[];for(let k=1;k<4;k++){const p=t[a][b],q=t[b][a];l=[...l,[a,p,'a'],[b,q,'c']];a=p;b=q;F.push({n:[[a,'a'],[b,'c']],l,s:`Meeting ${k}: orange is now at ${a}, blue at ${b}.`+(k===3?` Each has become the other.`:'')})}return F}},
+{name:'The judge above',law:'x*(x*y)=x; (x*y)*x=(y*x)*y',txt:'Every point is a fighter, and an arrow means "beats". For any two fighters there is always one who beats them both, yet nobody beats everyone.',t:[[0, 0, 4, 0, 0, 1, 3], [5, 1, 3, 1, 1, 1, 4], [2, 2, 2, 1, 0, 1, 0], [6, 2, 3, 3, 5, 3, 3], [2, 6, 4, 4, 4, 3, 4], [5, 0, 4, 4, 5, 5, 4], [6, 6, 1, 0, 1, 0, 6]],x:0,y:2,
+f(x,y){const t=this.t,B=(a,b)=>t[a][b]===a;if(x===y)return[{n:[[x,'a']],l:[],s:'Pick two different fighters.'}];const z=t[t[x][y]][x],top=[...Array(7).keys()].find(v=>v!==z&&B(v,z)),L=[z!==x&&[z,x,'a'],z!==y&&[z,y,'a']].filter(Boolean);
+const F=[{n:[[x,'c'],[y,'c']],l:B(x,y)?[[x,y,'c']]:B(y,x)?[[y,x,'c']]:[],s:B(x,y)?`${x} beats ${y}.`:B(y,x)?`${y} beats ${x}.`:`${x} and ${y} cannot beat each other.`},{n:[[x,'c'],[y,'c'],[z,'a']],l:L,s:z===x||z===y?`${z} already wins, so ${z} is the judge.`:`The judge is ${z}, who beats both.`}];
+F.push({n:[[x,'c'],[y,'c'],[z,'a'],[top,'a']],l:[...L,[top,z,'a']],s:`But ${top} beats the judge. There is no top.`});return F}},
+{name:'No ring of four',law:'x*(x*(y*x))=x; (x*y)*(y*x)=y',txt:'Each new word is the last word answering the one before it. The conversation can never go round in a ring of four.',t:[[0, 3, 3, 0, 3, 2, 3, 3], [1, 1, 0, 0, 1, 4, 4, 7], [2, 5, 2, 0, 4, 7, 7, 2], [4, 1, 2, 3, 3, 4, 6, 7], [0, 5, 5, 5, 4, 4, 6, 6], [1, 1, 5, 3, 2, 5, 4, 2], [6, 6, 2, 0, 1, 7, 6, 1], [7, 6, 6, 0, 5, 5, 7, 7]],x:0,y:1,
+f(x,y){const t=this.t,p=[x,y],F=[{n:[[x,'c'],[y,'a']],l:[[x,y,'a']],s:x===y?'One voice only answers itself. Pick two different ones.':`First ${x} speaks, then ${y}.`}];if(x===y)return F;const seen={[x+','+y]:0};for(let k=2;k<40;k++){const v=t[p[k-1]][p[k-2]];p.push(v);const l=p.slice(1).map((q,i)=>[p[i],q,'a']),key=p[k-1]+','+v,o=seen[key];let s=`Word ${k+1}: ${v}`;if(p[k-1]===v)s+=`. One voice repeats the other, and the talk falls silent.`;else if(o!=null)s+=`. The talk now goes round for ever in a ring of ${k-1-o}.`;F.push({n:p.map((q,i)=>[q,i===k?'a':'d']),l,s});if(o!=null||p[k-1]===v)break;seen[key]=k-1}return F}}]
+let w=0,F=[],k=0,timer=null
+const NS='http://www.w3.org/2000/svg',sv=(t,a,x)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;return e}
+const xy=()=>[+$('sx').value,+$('sy').value],C={a:'var(--a)',c:'var(--c)',d:'var(--b)'}
+function pos(i,n,r=150){const a=-Math.PI/2+i/n*2*Math.PI;return[200+r*Math.cos(a),200+r*Math.sin(a)]}
+function draw(){const n=W[w].t.length,fr=F[k],s=$('star');s.replaceChildren(sv('circle',{cx:200,cy:200,r:150,fill:'none',stroke:'var(--line)'}))
+fr.l.forEach(([p,q,c],i)=>{if(p===q)return;const a=pos(p,n),b=pos(q,n),d=Math.hypot(b[0]-a[0],b[1]-a[1]),u=[(b[0]-a[0])/d,(b[1]-a[1])/d],o=c==='c'?-4:4,A=[a[0]+u[0]*19-u[1]*o,a[1]+u[1]*19+u[0]*o],B=[b[0]-u[0]*21-u[1]*o,b[1]-u[1]*21+u[0]*o];s.append(sv('line',{x1:A[0],y1:A[1],x2:B[0]-u[0]*6,y2:B[1]-u[1]*6,stroke:C[c],'stroke-width':3}),sv('path',{d:`M${B[0]} ${B[1]}L${B[0]-u[0]*12-u[1]*6} ${B[1]-u[1]*12+u[0]*6}L${B[0]-u[0]*12+u[1]*6} ${B[1]-u[1]*12-u[0]*6}Z`,fill:C[c]}))})
+const m={};fr.n.forEach(([i,c])=>m[i]=c);for(let i=0;i<n;i++){const p=pos(i,n);s.append(sv('circle',{cx:p[0],cy:p[1],r:16,fill:m[i]?C[m[i]]:'var(--bg)',stroke:m[i]?C[m[i]]:'var(--b)','stroke-width':2}));const t=sv('text',{x:p[0],y:p[1]+5,'text-anchor':'middle'},i);t.style.fill=m[i]?'var(--bg)':'var(--ink)';t.style.fontWeight=700;s.append(t)}
+const end=k>=F.length-1;$('say').textContent=fr.s;$('step').disabled=$('run').disabled=end;$('step').style.opacity=$('run').style.opacity=end?.45:1}
+function stop(){clearInterval(timer);timer=null}
+function reset(){stop();F=W[w].f(...xy());k=0;draw()}
+function step(){if(k<F.length-1){k++;draw()}if(k>=F.length-1)stop()}
+function world(i){w=i;[...$('wl').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));const q=W[i];$('law').replaceChildren(el('code',q.law),el('br'),q.txt);for(const s of['sx','sy'])$(s).replaceChildren(...q.t.map((_,j)=>new Option(j,j)));$('sx').value=q.x;$('sy').value=q.y;reset()}
+W.forEach((q,i)=>{const b=el('button',q.name,'b');b.onclick=()=>world(i);$('wl').append(b)});$('sx').onchange=$('sy').onchange=reset;$('step').onclick=()=>{stop();step()};$('run').onclick=()=>{stop();timer=setInterval(step,matchMedia('(prefers-reduced-motion:reduce)').matches?20:700)};$('rst').onclick=reset;world(0)
+const FL=[['all','All 15'],['heir','For the heir'],['humans','For the humans'],['gods','For the gods']]
+FL.forEach(([k,t])=>{const b=el('button',t,'b');b.onclick=()=>{f=k;wall()};$('flt').append(b)})
+function wall(){[...$('flt').children].forEach((b,i)=>b.setAttribute('aria-pressed',FL[i][0]===f));[...$('wall').children].forEach((b,i)=>b.classList.toggle('off',f!=='all'&&b.dataset.to!==f))}
+function open(i){cur=i;const l=D.lives[i];$('di').src=l.id+'.svg';$('di').alt=l.title;$('dt').textContent=`"${l.title}", for ${to[l.to]}. School of ${l.school}, generation ${l.g}.`;$('dn').textContent=l.name;$('dm').textContent=l.mean;$('dx').textContent=l.ax;$('db').textContent=l.book;$('dc').textContent=l.conj
+$('dth').replaceChildren(...l.thm.map(t=>{const d=el('div',null,'t');d.append(el('code',t.s),el('p',t.w),el('p',(t.two?'Proved by two provers. ':'Proved by one prover, and every inference rechecked by another. ')+(t.score?`Beauty: ${t.score.join(' and ')} out of 10.`:'Not judged: one of its laws may be unnecessary.')+(t.lib?` Librarian: ${V[t.lib.v].toLowerCase()}.`:''),'m'));return d}));$('pv').disabled=l.g===4;$('nx').disabled=l.g===6;$('pv').style.opacity=l.g===4?.4:1;$('nx').style.opacity=l.g===6?.4:1;if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}
+$('cl').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};$('pv').onclick=()=>open(cur-1);$('nx').onclick=()=>open(cur+1)
+function chart(){if(!D)return;const s=$('chart'),w=s.clientWidth,l=w<560?16:130,r=16,X=v=>l+(v-1)/9*(w-l-r),A=D.lives.flatMap((v,i)=>v.thm.filter(t=>t.score).map(t=>({...t,who:v.name,i}))),R=D.rival,G=[['The agents',A,'var(--a)'],['Random search',R,'var(--b)']],R0=w<560?5.5:7;s.replaceChildren();let y=0
+for(const[n,L,c]of G){const by={};for(const t of L){const m=(t.score[0]+t.score[1])/2;(by[m]??=[]).push(t)}const h=Math.max(...Object.values(by).map(q=>q.length))*(R0*2+2)+34;y+=h;s.append(sv('line',{x1:l,x2:w-r,y1:y,y2:y,stroke:'var(--line)'}),sv('text',{x:w<560?l:0,y:w<560?y-h+16:y-6},n))
+for(const m in by)by[m].forEach((t,k)=>{const d=sv('circle',{cx:X(+m),cy:y-R0-3-k*(R0*2+2),r:R0,fill:c,class:'dot',tabindex:0,role:'button','aria-label':`Score ${m}: ${t.s}`});const go=()=>{$('tip').replaceChildren(el('b',`${m} out of 10. ${t.who||'Random search'}. `),el('code',t.s),...(t.w?[' ',t.w]:['  under the law ',el('code',t.ax)]))};d.onmouseenter=d.onfocus=d.onclick=go;d.onkeydown=e=>{if(e.key==='Enter')go()};s.append(d)})}
+for(let v=1;v<=10;v++)s.append(sv('text',{x:X(v),y:y+22,'text-anchor':'middle'},v));s.setAttribute('height',y+30);s.style.height=y+30+'px'}
+new ResizeObserver(chart).observe($('chart'))
+function lib(){const F=D.lives.flatMap((l,i)=>l.thm.filter(t=>t.lib).map(t=>({l,i,t}))),order=['no prior found','known structure, this law not found','easy corollary of known work','known'];F.sort((a,b)=>order.indexOf(a.t.lib.v)-order.indexOf(b.t.lib.v));const box=$('lib');box.append(el('p','Possibly. Three librarians tried to show that the best nine were already known. For five, the world is a known kind. For four, they found no earlier version. Their notes call two of those four shallow or close to a rewording, and suspect two are relatives. The strongest is The algebra of threes: one law, under which nobody can ever turn into the one they meet.'));let last
+for(const{l,t}of F){if(last!==t.lib.v){last=t.lib.v;box.append(el('h3',V[last]))}const d=el('details');d.style.marginBottom='12px';const s=el('summary',l.name);s.style.cssText='cursor:pointer;min-height:32px';d.append(s,el('p',t.lib.e,'m'));for(const u of t.lib.src.filter(u=>/^https?:\/\//.test(u)).slice(0,4)){const a=el('a',new URL(u).hostname);a.href=u;a.target='_blank';a.rel='noopener';a.style.marginRight='14px';d.append(a)}box.append(d)}}
+fetch('lives.json').then(r=>r.json()).then(j=>{D=j;const s=[...new Set(D.lives.map(l=>l.school))];for(const g of[4,5,6])for(const k of s){const i=D.lives.findIndex(l=>l.school===k&&l.g===g),l=D.lives[i],b=el('button',null,'art');b.dataset.to=l.to;const im=el('img');im.src=l.id+'.svg';im.alt='';im.loading='lazy';b.append(im,el('b',l.title),el('span',`${cap(k)}, generation ${g}. For ${to[l.to]}`));b.onclick=()=>open(i);$('wall').append(b)}wall();chart();lib()}).catch(()=>$('wall').append(el('p','The gallery could not be loaded. Reload to try again.')))
+}</script></body></html>

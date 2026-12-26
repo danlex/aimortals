@@ -1,0 +1,2 @@
+translation-6-2 proved steps 59 rechecked 55 of 55 last step is a contradiction: ($false)
+translation-6-3 proved steps 51 rechecked 47 of 47 last step is a contradiction: ($false)
