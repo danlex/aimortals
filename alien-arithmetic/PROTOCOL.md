@@ -9,3 +9,10 @@
 - Reference: a solver told the law's general shape recovers all 40 from 3 lives of data in every lawful world, and finds no fit in any lawless one.
 - "New mathematics" here means new to these agents and not named in their prompt. It does not mean new to humanity; that needs a separate literature check.
 - Smoke-test lives only choose the model and are discarded.
+
+## Amendment 1 (after 4 smoke-test lives, before the main run)
+- Sonnet solved a lawful world alone from 64 collisions, so each life now sees 8 new collisions, not 16 (64 by life 8). Model: Sonnet, medium effort.
+- New random worlds. Smoke-test worlds and lives are discarded.
+- p_law reworded: a lawless agent gave 95% to a true but unhelpful rule (no repeats in a row or column). It now asks about a law that predicts most unseen collisions. Added expected_right (0 to 40).
+- Smoke agents shared a scratch folder with the answer file and listed it; no logged command opened it. Answers moved, agents told to use no files, and all commands are audited after the run.
+- Primary measure, success rule and theorem rule unchanged.

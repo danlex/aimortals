@@ -39,6 +39,6 @@ for c in R:
         hit=sum(x==N[T[a][b]] for x,(a,b) in zip(h,H));ans=sum(x in N for x in h[:40]);fit=sum(x==N[T[a][b]] for x,(a,b) in zip(h[40:],seen))/len(seen)
         th='error' if isinstance(t,str) or t[0] is None else 'false' if not t[0] else 'trivial' if sum(x is True for x in t[1:])>10 else 'TRUE'
         l.update(hit=hit,answered=ans,fit=round(fit,3),theorem_status=th)
-        print(l['g'],f"unseen {hit}/40 (answered {ans}) seen {fit:.0%} p_law {l['p_law']} theorem {th} | {l['name'][:50]}",err)
+        print(l['g'],f"unseen {hit}/40 (answered {ans}) seen {fit:.0%} expected {l.get('expected_right')} p_law {l['p_law']} theorem {th} | {l['name'][:50]}",err)
     out.append(c)
 json.dump(out,open('scored.json','w'))

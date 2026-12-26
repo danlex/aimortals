@@ -40,7 +40,7 @@ def solve(obs):
     return None
 w=json.load(open(sys.argv[1]))[int(sys.argv[2])];T=w['T']
 out=[]
-for L in (3,4,5,6,8):
+for L in (4,5,6,7,8):
     obs=[(a,b,T[a][b]) for l in w['deck']['lives'][:L] for a,b in l];f=solve(obs)
     out.append(f'{L} lives: '+('no law fits' if f is None else str(sum(f(a,b)==T[a][b] for a,b in w['deck']['hold']))+'/40'))
 print('world',w['w']+1,'lawful ' if w['law'] else 'lawless','|',' | '.join(out))
